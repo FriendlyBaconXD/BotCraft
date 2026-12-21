@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "botcraft",
+  "version": "${version}",
+  "name": "BotCraft",
+  "description": "Autonomous bot players that gather resources, build a base, farm, travel dimensions and fight bosses alongside you.",
+  "authors": [
+    "BotCraft contributors"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.botcraft.BotCraft"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
