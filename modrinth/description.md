@@ -38,6 +38,13 @@ Or in-game (operator): `/botcraft status`, `/botcraft setcount 5`, `/botcraft te
 - `/botcraft tell <bots> <task>` — `<bots>` can be a name, `Ada,Babbage`, `all`, a count (`3`), or a range (`2-4`)
 - `/botcraft tell <bots> say <message>`
 
+## Privacy & disclosures
+
+- No telemetry, no ads, no paid features — fully free and open source (MIT).
+- No generative AI: bots use a hand-written rule-based planner and pathfinding.
+- Files are only read/written inside your Minecraft config/world folders.
+- Optional skin import: if you type a Minecraft username in the settings screen, the mod queries Mojang's public profile API to fetch that skin. Nothing is sent anywhere unless you enter a username.
+
 ---
 
 *Source code, issue tracker and builds: see the project repository.*
