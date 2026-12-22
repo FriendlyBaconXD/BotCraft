@@ -2,6 +2,7 @@
   "required": true,
   "minVersion": "0.8",
   "package": "dev.botcraft.client.mixin",
+  "refmap": "botcraft-refmap.json",
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
   "client": [

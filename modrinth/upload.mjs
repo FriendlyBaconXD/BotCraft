@@ -56,8 +56,8 @@ async function main() {
   }
 
   const builds = [
-    { file: 'versions/1.21.1/build/libs/botcraft-1.21.1-1.0.0.jar', gameVersions: ['1.21.1'], versionNumber: '1.0.1+1.21.1', name: 'BotCraft 1.0.1 (1.21.1)' },
-    { file: 'versions/26.4.1/build/libs/botcraft-26.4.1-1.0.0.jar', gameVersions: ['26.4.1'], versionNumber: '1.0.1+26.4.1', name: 'BotCraft 1.0.1 (26.4.1)' },
+    { file: 'versions/1.21.1/build/libs/botcraft-1.21.1-1.0.0.jar', gameVersions: ['1.21.1'], versionNumber: '1.0.2+1.21.1', name: 'BotCraft 1.0.2 (1.21.1)' },
+    { file: 'versions/26.4.1/build/libs/botcraft-26.4.1-1.0.0.jar', gameVersions: ['26.4.1'], versionNumber: '1.0.2+26.4.1', name: 'BotCraft 1.0.2 (26.4.1)' },
   ];
   for (const b of builds) {
     if (!existsSync(b.file)) { console.log('missing build, skipping:', b.file); continue; }
