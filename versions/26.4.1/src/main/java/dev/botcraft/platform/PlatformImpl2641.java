@@ -65,6 +65,32 @@ final class PlatformImpl2641 implements Platform {
     public void placeBotPlayer(MinecraftServer server, GameProfile profile, ServerPlayer player) {
         BotConnection connection = new BotConnection();
         CommonListenerCookie cookie = CommonListenerCookie.createInitial(profile, false);
+        // 26.4.1: placeNewPlayer no longer loads playerdata (PrepareSpawnTask does it in the
+        // real login flow: load NBT into the player, snap to saved position, then place).
+        // Replicate that here so bots keep inventory/position across restarts.
+        try {
+            var nameAndId = new net.minecraft.server.players.NameAndId(profile.id(), profile.name());
+            var tagOpt = server.getPlayerList().loadPlayerData(nameAndId);
+            if (tagOpt.isPresent()) {
+                try (var reporter = new net.minecraft.util.ProblemReporter.ScopedCollector(player.problemPath(), BotCraft.LOGGER)) {
+                    var input = net.minecraft.world.level.storage.TagValueInput.create(reporter, server.registryAccess(), tagOpt.get());
+                    var saved = input.read(ServerPlayer.SavedPosition.MAP_CODEC)
+                            .orElse(ServerPlayer.SavedPosition.EMPTY);
+                    saved.dimension().flatMap(k -> Optional.ofNullable(server.getLevel(k))).ifPresent(lvl -> {
+                        if (player.level() != lvl) {
+                            player.setServerLevel(lvl);
+                        }
+                    });
+                    player.load(input);
+                    saved.position().ifPresent(pos -> {
+                        var rot = saved.rotation().orElse(new net.minecraft.world.phys.Vec2(0, 0));
+                        player.snapTo(pos, rot.x, rot.y);
+                    });
+                }
+            }
+        } catch (Throwable t) {
+            BotCraft.LOGGER.warn("[BotCraft] could not load saved data for {}: {}", profile.name(), t.getMessage());
+        }
         server.getPlayerList().placeNewPlayer(connection, player, cookie);
         BotListener listener = new BotListener(server, connection, player, cookie);
         connection.setInboundListener(listener);
@@ -303,5 +329,31 @@ final class PlatformImpl2641 implements Platform {
     @Override
     public com.mojang.brigadier.arguments.ArgumentType<String> stringArgument() {
         return net.minecraft.commands.arguments.StringArgument.string();
+    }
+
+    @Override
+    public void copyPlayerData(MinecraftServer server, UUID from, UUID to) {
+        try {
+            var dir = server.getWorldPath(LevelResource.PLAYER_DATA_DIR);
+            Files.createDirectories(dir);
+            Files.copy(dir.resolve(from + ".dat"), dir.resolve(to + ".dat"),
+                    java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        } catch (IOException e) {
+            BotCraft.LOGGER.warn("[BotCraft] could not copy playerdata {} -> {}: {}", from, to, e.getMessage());
+        }
+    }
+
+    @Override
+    public void applySkinTexture(GameProfile profile, String textureValue) {
+        profile.properties().put("textures", new com.mojang.authlib.properties.Property("textures", textureValue));
+    }
+
+    @Override
+    public void setTeamColor(Object team, String colorName) {
+        try {
+            var tc = net.minecraft.world.scores.TeamColor.byName(colorName);
+            ((net.minecraft.world.scores.PlayerTeam) team).setColor(java.util.Optional.ofNullable(tc));
+        } catch (Throwable ignored) {
+        }
     }
 }

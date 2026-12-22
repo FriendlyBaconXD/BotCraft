@@ -272,7 +272,7 @@ public final class Goals {
         ServerPlayer player = brain.player();
         return new SequenceTask(List.of(
                 new MineUntilTask(
-                        () -> BlockUtil.findNearest(player.level(), player.blockPosition(), 32, BlockUtil::isLog),
+                        () -> BlockUtil.findLowest(player.level(), player.blockPosition(), 28, BlockUtil::isLog),
                         () -> InventoryUtil.countTag(player, Ids.itemTag("minecraft:logs")) >= 2
                                 || InventoryUtil.countTag(player, Ids.itemTag("minecraft:planks")) >= wanted,
                         14),
@@ -1027,7 +1027,7 @@ public final class Goals {
         }
         if (path.contains("log") || path.contains("wood")) {
             return new MineUntilTask(
-                    () -> BlockUtil.findNearest(player.level(), player.blockPosition(), 32, BlockUtil::isLog),
+                    () -> BlockUtil.findLowest(player.level(), player.blockPosition(), 28, BlockUtil::isLog),
                     () -> InventoryUtil.countTag(player, Ids.itemTag("minecraft:logs")) >= gap, gap + 4);
         }
         if (path.contains("cobble") || path.contains("stone")) {
@@ -1250,8 +1250,16 @@ public final class Goals {
         double ang = (brain.player().tickCount * 0.0007) + Math.abs(brain.name().hashCode()) % 628 / 100.0;
         int tx = centre.getX() + (int) (Math.cos(ang) * record.exploreRadius);
         int tz = centre.getZ() + (int) (Math.sin(ang) * record.exploreRadius);
-        int gy = BlockUtil.groundY(player.level(), tx, tz);
-        BlockPos target = new BlockPos(tx, gy, tz);
+        // NOTE: groundY on an ungenerated chunk returns the world bottom; the
+        // navigator snaps Y to standable ground anyway, so aim at feet level.
+        int ty = player.blockPosition().getY();
+        if (player.level().hasChunkAt(tx, tz)) {
+            int gy = BlockUtil.groundY(player.level(), tx, tz);
+            if (gy > ty - 24 && gy < ty + 24) {
+                ty = gy;
+            }
+        }
+        BlockPos target = new BlockPos(tx, ty, tz);
         return new NavTask(target, Navigator.Options.WALK, 3.0, 600);
     }
 

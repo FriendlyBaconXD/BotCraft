@@ -44,6 +44,15 @@ public final class SequenceTask extends BaseTask {
         }
     }
 
+    /** Name of the step currently running (used for chat announcements). */
+    public String currentStepName() {
+        if (index < steps.size()) {
+            Task step = steps.get(index);
+            return step instanceof SequenceTask seq ? seq.currentStepName() : step.name();
+        }
+        return "sequence";
+    }
+
     @Override
     public String name() {
         return "sequence";

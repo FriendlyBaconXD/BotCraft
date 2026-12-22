@@ -116,4 +116,13 @@ public interface Platform {
 
     /** A quoted-or-single-token string argument (allows commas etc., unlike word()). */
     com.mojang.brigadier.arguments.ArgumentType<String> stringArgument();
+
+    /** Copies a bot's saved playerdata to a new UUID (used when renaming a bot). */
+    void copyPlayerData(MinecraftServer server, UUID from, UUID to);
+
+    /** Attaches an unsigned skin texture property to a game profile. */
+    void applySkinTexture(GameProfile profile, String textureValue);
+
+    /** Sets a scoreboard team's colour from a ChatFormatting/TeamColor name (team type differs per version). */
+    void setTeamColor(Object team, String colorName);
 }

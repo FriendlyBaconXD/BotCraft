@@ -179,11 +179,39 @@ public final class BlockUtil {
                 : scanStandable(level, target);
     }
 
+    /**
+     * Finds the lowest matching block within radius (ties broken by distance).
+     * Used for trees: chop the trunk from the bottom up, never the canopy first.
+     */
+    public static BlockPos findLowest(Level level, BlockPos from, int radius, Predicate<BlockState> pred) {
+        BlockPos best = null;
+        int bestY = Integer.MAX_VALUE;
+        double bestDist = Double.MAX_VALUE;
+        for (int dx = -radius; dx <= radius; dx++) {
+            for (int dz = -radius; dz <= radius; dz++) {
+                if (dx * dx + dz * dz > radius * radius) continue;
+                for (int dy = -4; dy <= radius; dy++) {
+                    BlockPos pos = from.offset(dx, dy, dz);
+                    if (!level.hasChunkAt(pos)) continue;
+                    if (pred.test(level.getBlockState(pos))) {
+                        double d = pos.distSqr(from);
+                        if (pos.getY() < bestY || (pos.getY() == bestY && d < bestDist)) {
+                            bestY = pos.getY();
+                            bestDist = d;
+                            best = pos.immutable();
+                        }
+                    }
+                }
+            }
+        }
+        return best;
+    }
+
     private static BlockPos scanStandable(Level level, BlockPos around) {
         BlockPos best = null;
         double bestDist = Double.MAX_VALUE;
         for (int dx = -2; dx <= 2; dx++) {
-            for (int dy = -2; dy <= 2; dy++) {
+            for (int dy = -6; dy <= 2; dy++) {
                 for (int dz = -2; dz <= 2; dz++) {
                     BlockPos pos = around.offset(dx, dy, dz);
                     if (isStandable(level, pos)) {

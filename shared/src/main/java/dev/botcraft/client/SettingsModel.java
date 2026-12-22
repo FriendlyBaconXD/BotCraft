@@ -1,0 +1,75 @@
+package dev.botcraft.client;
+
+import dev.botcraft.BotCraft;
+import dev.botcraft.bot.BotManager;
+import dev.botcraft.config.BotConfig;
+import net.minecraft.client.Minecraft;
+
+/**
+ * Working copy behind the BotCraft pause-menu settings screen. Edits live here
+ * until the player presses Save, at which point they are written to the config
+ * and — in singleplayer / LAN-hosted worlds — applied to the running server
+ * immediately (renames migrate playerdata, colours apply, skins prefetch).
+ */
+public final class SettingsModel {
+    public int count;
+    public boolean autoSpawn;
+    public boolean chattyBots;
+    public boolean debug;
+    public final String[] names = new String[10];
+    public final String[] colors = new String[10];
+    public final String[] skins = new String[10];
+
+    public SettingsModel() {
+        BotConfig c = BotCraft.config;
+        this.count = c.botCount;
+        this.autoSpawn = c.autoSpawn;
+        this.chattyBots = c.chattyBots;
+        this.debug = c.debug;
+        for (int i = 0; i < 10; i++) {
+            names[i] = c.nameForIndex(i);
+            colors[i] = c.colorNameForIndex(i);
+            skins[i] = c.skinForIndex(i);
+        }
+    }
+
+    public void applyToConfig() {
+        BotConfig c = BotCraft.config;
+        c.botCount = Math.max(0, Math.min(10, count));
+        c.autoSpawn = autoSpawn;
+        c.chattyBots = chattyBots;
+        c.debug = debug;
+        for (int i = 0; i < 10; i++) {
+            if (i < c.botNames.size()) {
+                c.botNames.set(i, names[i]);
+            } else {
+                c.botNames.add(names[i]);
+            }
+            if (i < c.botNameColors.size()) {
+                c.botNameColors.set(i, colors[i]);
+            } else {
+                c.botNameColors.add(colors[i]);
+            }
+            if (i < c.botSkins.size()) {
+                c.botSkins.set(i, skins[i] == null ? "" : skins[i]);
+            } else {
+                c.botSkins.add(skins[i] == null ? "" : skins[i]);
+            }
+        }
+        c.clamp();
+        c.save();
+    }
+
+    /** If this client also hosts the integrated server, apply settings live. */
+    public void applyLiveIfSingleplayer() {
+        try {
+            Minecraft mc = Minecraft.getInstance();
+            if (mc != null && mc.getSingleplayerServer() != null) {
+                BotManager.applyFromConfig();
+            }
+        } catch (Throwable ignored) {
+            // remote multiplayer: settings are written to the local config file;
+            // the server owner edits the server's config (see screen note).
+        }
+    }
+}

@@ -280,4 +280,29 @@ final class PlatformImpl1211 implements Platform {
     public com.mojang.brigadier.arguments.ArgumentType<String> stringArgument() {
         return com.mojang.brigadier.arguments.StringArgumentType.string();
     }
+
+    @Override
+    public void copyPlayerData(MinecraftServer server, UUID from, UUID to) {
+        try {
+            var dir = server.getWorldPath(LevelResource.PLAYER_DATA_DIR);
+            Files.createDirectories(dir);
+            Files.copy(dir.resolve(from + ".dat"), dir.resolve(to + ".dat"),
+                    java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+        } catch (IOException e) {
+            BotCraft.LOGGER.warn("[BotCraft] could not copy playerdata {} -> {}: {}", from, to, e.getMessage());
+        }
+    }
+
+    @Override
+    public void applySkinTexture(GameProfile profile, String textureValue) {
+        profile.getProperties().put("textures", new com.mojang.authlib.properties.Property("textures", textureValue));
+    }
+
+    @Override
+    public void setTeamColor(Object team, String colorName) {
+        try {
+            ((net.minecraft.world.scores.PlayerTeam) team).setColor(net.minecraft.ChatFormatting.valueOf(colorName));
+        } catch (Throwable ignored) {
+        }
+    }
 }

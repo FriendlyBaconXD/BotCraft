@@ -8,12 +8,16 @@
     "BotCraft contributors"
   ],
   "license": "MIT",
+  "icon": "assets/botcraft/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
       "dev.botcraft.BotCraft"
     ]
   },
+  "mixins": [
+    "botcraft.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~1.21.1",

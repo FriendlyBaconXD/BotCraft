@@ -37,7 +37,7 @@ public final class BotCraftCommand {
                 .then(Commands.literal("reload").executes(ctx -> {
                     if (!allowed(ctx)) return 0;
                     BotCraft.config = BotConfig.load();
-                    BotManager.applyConfigPopulation();
+                    BotManager.applyFromConfig();
                     return success(ctx, "config reloaded, botCount=" + BotCraft.config.botCount);
                 }))
                 .then(Commands.literal("setcount")

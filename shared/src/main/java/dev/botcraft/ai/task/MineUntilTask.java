@@ -70,6 +70,7 @@ public final class MineUntilTask extends BaseTask {
         if (dist > 4.4) {
             BlockPos stand = BlockUtil.findStandPos(level, target, true);
             if (stand == null) {
+                blacklist.put(target.immutable(), player.tickCount);
                 target = null;
                 return Result.RUNNING;
             }

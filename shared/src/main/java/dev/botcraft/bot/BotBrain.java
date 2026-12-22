@@ -8,6 +8,8 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 
+import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 
 /**
@@ -39,6 +41,77 @@ public final class BotBrain {
     private int mineTicks;
 
     private long urgentCooldownUntil;
+
+    // ---- chat personality ----
+    private String lastSpokenCategory;
+    private int lastSpokeTick = -100000;
+    private int sayCounter;
+
+    private static final Map<String, List<String>> PHRASES = Map.ofEntries(
+            Map.entry("mining", List.of("Mining some blocks", "Digging away", "Working on this rock")),
+            Map.entry("gathering", List.of("Gathering supplies", "Chopping wood and picking things up", "Stocking up on resources")),
+            Map.entry("crafting", List.of("Crafting some gear", "Putting the crafting table to work", "Making something useful")),
+            Map.entry("building", List.of("Building at the base", "Working on the house", "Raising some walls")),
+            Map.entry("strip mining", List.of("Digging a tunnel, eyes open for ore", "Strip mining for valuables", "Tunnelling deep")),
+            Map.entry("farming", List.of("Tending the farm", "Checking the crops", "Farm work time")),
+            Map.entry("animals", List.of("Looking after the animals", "Feeding the livestock")),
+            Map.entry("fighting", List.of("Fighting!", "Hostiles nearby — engaging", "Defending the area")),
+            Map.entry("travelling", List.of("Heading out to explore", "On my way", "Travelling to check something out")),
+            Map.entry("sleeping", List.of("Heading to bed", "Time to sleep", "Calling it a night")),
+            Map.entry("storing loot", List.of("Storing loot at the base", "Dropping off what I found")),
+            Map.entry("smelting", List.of("Smelting ore", "Working the furnace")),
+            Map.entry("eating", List.of("Grabbing a bite", "Time for a snack")),
+            Map.entry("taking a breather", List.of("Taking a breather", "Catching my breath")),
+            Map.entry("making obsidian", List.of("Making obsidian", "Careful with the lava...")),
+            Map.entry("scouting for a base spot", List.of("Scouting for a good base spot")),
+            Map.entry("searching for the end portal", List.of("Searching the stronghold for the portal", "Hunting for the end portal room")),
+            Map.entry("working", List.of("Working on something", "On it"))
+    );
+
+    /** Broadcasts a chat line as this bot (subject to caller throttling). */
+    public void say(String text) {
+        BotManager.broadcastBotChat(name(), text);
+    }
+
+    private void announceTask(Task task) {
+        if (BotCraft.config == null || !BotCraft.config.chattyBots || task == null) {
+            return;
+        }
+        String category = categoryOf(task);
+        int now = player.tickCount;
+        if (category.equals(lastSpokenCategory) || now - lastSpokeTick < 900) {
+            return;
+        }
+        List<String> options = PHRASES.getOrDefault(category, PHRASES.get("working"));
+        String phrase = options.get(Math.floorMod(name().hashCode() + sayCounter++ * 31, options.size()));
+        say(phrase);
+        lastSpokenCategory = category;
+        lastSpokeTick = now;
+    }
+
+    private static String categoryOf(Task task) {
+        String name = task instanceof SequenceTask seq ? seq.currentStepName() : task.name();
+        return switch (name) {
+            case "mine" -> "mining";
+            case "gather", "collect" -> "gathering";
+            case "craft" -> "crafting";
+            case "build", "place" -> "building";
+            case "strip-mine" -> "strip mining";
+            case "farm-setup", "farm-harvest", "farm-tend" -> "farming";
+            case "animals" -> "animals";
+            case "combat", "boss fight" -> "fighting";
+            case "travel", "portal", "dimension-travel" -> "travelling";
+            case "sleep" -> "sleeping";
+            case "storage" -> "storing loot";
+            case "smelt" -> "smelting";
+            case "eat" -> "eating";
+            case "idle" -> "taking a breather";
+            case "obsidian" -> "making obsidian";
+            case "find-base" -> "scouting for a base spot";
+            case "end-portal" -> "searching for the end portal";
+            default -> "working";
+        };
+    }
 
     public BotBrain(ServerPlayer player, Role role) {
         this.player = player;
@@ -155,6 +228,7 @@ public final class BotBrain {
         clearMineProgress();
         if (task != null) {
             logDebug("new task: " + task.name());
+            announceTask(task);
         }
     }
 
