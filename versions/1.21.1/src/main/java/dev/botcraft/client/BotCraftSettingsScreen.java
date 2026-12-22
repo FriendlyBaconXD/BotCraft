@@ -82,8 +82,25 @@ public class BotCraftSettingsScreen extends Screen {
         }).bounds(left + 494, 34, 140, 20).build();
         this.addRenderableWidget(debugButton);
 
+        this.addRenderableWidget(toggleButton("Nether", () -> model.allowNether, v -> model.allowNether = v, left, 60, 150));
+        this.addRenderableWidget(toggleButton("The End", () -> model.allowEnd, v -> model.allowEnd = v, left + 158, 60, 150));
+        this.addRenderableWidget(toggleButton("Building", () -> model.allowBuilding, v -> model.allowBuilding = v, left + 316, 60, 150));
+        this.addRenderableWidget(toggleButton("Farming", () -> model.allowFarming, v -> model.allowFarming = v, left + 474, 60, 150));
+        this.addRenderableWidget(toggleButton("Combat", () -> model.allowCombat, v -> model.allowCombat = v, left, 86, 150));
+        this.addRenderableWidget(toggleButton("Dig while travelling", () -> model.allowDigWhileTravelling, v -> model.allowDigWhileTravelling = v, left + 158, 86, 190));
+        Button budgetButton = Button.builder(Component.literal("Path budget: " + model.pathfindingBudgetPerTick), b -> {
+            int[] presets = {2000, 4000, 6000, 10000, 16000, 25000};
+            int next = presets[presets.length - 1];
+            for (int p : presets) {
+                if (p > model.pathfindingBudgetPerTick) { next = p; break; }
+            }
+            model.pathfindingBudgetPerTick = next;
+            b.setMessage(Component.literal("Path budget: " + next));
+        }).bounds(left + 356, 86, 190, 20).build();
+        this.addRenderableWidget(budgetButton);
+
         int rows = displayRows();
-        int y0 = 96;
+        int y0 = 130;
         for (int i = 0; i < rows; i++) {
             final int idx = i;
             int y = y0 + i * 24;
@@ -126,6 +143,15 @@ public class BotCraftSettingsScreen extends Screen {
         return v ? "ON" : "OFF";
     }
 
+    private Button toggleButton(String label, java.util.function.Supplier<Boolean> getter,
+                                  java.util.function.Consumer<Boolean> setter, int x, int y, int w) {
+        return Button.builder(Component.literal(label + ": " + onOff(getter.get())), b -> {
+            boolean v = !getter.get();
+            setter.accept(v);
+            b.setMessage(Component.literal(label + ": " + onOff(v)));
+        }).bounds(x, y, w, 20).build();
+    }
+
     private Component colorLabel(int idx) {
         String display = nameBoxes[idx] != null ? nameBoxes[idx].getValue() : model.names[idx];
         if (display == null || display.isBlank()) {
@@ -156,12 +182,12 @@ public class BotCraftSettingsScreen extends Screen {
         super.render(graphics, mouseX, mouseY, partialTick);
         int center = this.width / 2;
         graphics.drawCenteredString(this.font, Component.literal("BotCraft Settings"), center, 10, 0xFFFFFF);
-        graphics.drawString(this.font, "Name", 44, 82, 0xAAAAAA);
-        graphics.drawString(this.font, "Name colour", 172, 82, 0xAAAAAA);
-        graphics.drawString(this.font, "Skin (import by username)", 310, 82, 0xAAAAAA);
+        graphics.drawString(this.font, "Name", 44, 116, 0xAAAAAA);
+        graphics.drawString(this.font, "Name colour", 172, 116, 0xAAAAAA);
+        graphics.drawString(this.font, "Skin (import by username)", 310, 116, 0xAAAAAA);
         int rows = displayRows();
         for (int i = 0; i < rows; i++) {
-            graphics.drawString(this.font, "#" + (i + 1), 20, 96 + i * 24 + 6, 0xAAAAAA);
+            graphics.drawString(this.font, "#" + (i + 1), 20, 130 + i * 24 + 6, 0xAAAAAA);
         }
         Component note = Component.literal("Changes apply instantly in singleplayer. On a remote server, edit config/botcraft.json on the server.");
         graphics.drawCenteredString(this.font, note, center, this.height - 44, 0x999999);

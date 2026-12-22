@@ -16,6 +16,13 @@ public final class SettingsModel {
     public boolean autoSpawn;
     public boolean chattyBots;
     public boolean debug;
+    public boolean allowNether;
+    public boolean allowEnd;
+    public boolean allowBuilding;
+    public boolean allowFarming;
+    public boolean allowCombat;
+    public boolean allowDigWhileTravelling;
+    public int pathfindingBudgetPerTick;
     public final String[] names = new String[10];
     public final String[] colors = new String[10];
     public final String[] skins = new String[10];
@@ -26,6 +33,13 @@ public final class SettingsModel {
         this.autoSpawn = c.autoSpawn;
         this.chattyBots = c.chattyBots;
         this.debug = c.debug;
+        this.allowNether = c.allowNether;
+        this.allowEnd = c.allowEnd;
+        this.allowBuilding = c.allowBuilding;
+        this.allowFarming = c.allowFarming;
+        this.allowCombat = c.allowCombat;
+        this.allowDigWhileTravelling = c.allowDigWhileTravelling;
+        this.pathfindingBudgetPerTick = c.pathfindingBudgetPerTick;
         for (int i = 0; i < 10; i++) {
             names[i] = c.nameForIndex(i);
             colors[i] = c.colorNameForIndex(i);
@@ -39,6 +53,13 @@ public final class SettingsModel {
         c.autoSpawn = autoSpawn;
         c.chattyBots = chattyBots;
         c.debug = debug;
+        c.allowNether = allowNether;
+        c.allowEnd = allowEnd;
+        c.allowBuilding = allowBuilding;
+        c.allowFarming = allowFarming;
+        c.allowCombat = allowCombat;
+        c.allowDigWhileTravelling = allowDigWhileTravelling;
+        c.pathfindingBudgetPerTick = pathfindingBudgetPerTick;
         for (int i = 0; i < 10; i++) {
             if (i < c.botNames.size()) {
                 c.botNames.set(i, names[i]);
