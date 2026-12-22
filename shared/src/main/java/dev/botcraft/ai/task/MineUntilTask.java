@@ -22,6 +22,7 @@ public final class MineUntilTask extends BaseTask {
     private int mined;
     private int failedFinds;
     private final java.util.Map<BlockPos, Integer> blacklist = new java.util.HashMap<>();
+    private net.minecraft.world.entity.item.ItemEntity collectTarget;
 
     public MineUntilTask(Supplier<BlockPos> finder, Supplier<Boolean> done, int maxBlocks) {
         super(900, true);
@@ -40,6 +41,19 @@ public final class MineUntilTask extends BaseTask {
         }
         if (mined >= maxBlocks) {
             return Result.SUCCESS;
+        }
+        // collect drops from the last block before hunting the next one
+        if (collectTarget != null) {
+            if (!collectTarget.isAlive() || collectTarget.getItem().isEmpty()) {
+                collectTarget = null;
+            } else {
+                var nav = brain.navigator().moveTo(collectTarget.blockPosition(), Navigator.Options.WALK, 0.7);
+                if (nav == Navigator.Status.FAILED) {
+                    collectTarget = null;
+                } else {
+                    return Result.RUNNING;
+                }
+            }
         }
         if (target == null || level.getBlockState(target).isAir()) {
             target = finder.get();
@@ -85,6 +99,8 @@ public final class MineUntilTask extends BaseTask {
         Mining.Tick t = Mining.tickMine(brain, target);
         if (t == Mining.Tick.BROKEN || t == Mining.Tick.GONE) {
             mined++;
+            // walk over the drops before hunting the next block
+            collectTarget = CollectTask.nearestItem(player, 7);
             target = null;
             return Result.RUNNING;
         }

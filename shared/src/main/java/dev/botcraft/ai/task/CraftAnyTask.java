@@ -18,6 +18,7 @@ public final class CraftAnyTask extends BaseTask {
     private final List<Item> alternatives;
     private final TagKey<Item> countingTag;
     private final int wanted;
+    private Item preferred;
 
     public CraftAnyTask(List<Item> alternatives, TagKey<Item> countingTag, int wanted) {
         super(60, true);
@@ -35,9 +36,23 @@ public final class CraftAnyTask extends BaseTask {
             return Result.SUCCESS;
         }
         int crafted = 0;
+        // Try the last successful alternative first, and stop at the first one that
+        // crafts anything: rescanning every alternative (2100+ recipes each) per tick
+        // would spam the recipe manager for no benefit.
+        java.util.List<Item> ordered = new java.util.ArrayList<>();
+        if (preferred != null) ordered.add(preferred);
         for (Item item : alternatives) {
-            crafted += Platform.get().craftItem(brain.player(), item, wanted - have);
+            if (item != preferred) ordered.add(item);
+        }
+        for (Item item : ordered) {
+            int made = Platform.get().craftItem(brain.player(), item, wanted - have);
+            crafted += made;
+            if (made > 0) {
+                preferred = item;
+                break;
+            }
             if (InventoryUtil.countTag(brain.player(), countingTag) >= wanted) {
+                preferred = item;
                 break;
             }
         }

@@ -68,6 +68,9 @@ Adapters are optional — BotCraft works fully with zero other mods.
 | `allowDigWhileTravelling` | true | Tunnelling while pathing |
 | `pathfindingBudgetPerTick` | 6000 | Shared A* budget (server performance dial) |
 | `debug` | false | Verbose per-bot task logging |
+| `chattyBots` | true | Bots announce what they're doing / planning next in chat |
+| `botNameColors` | per-slot colours | Team colour per bot (tab list + nameplate) |
+| `botSkins` | empty = default | Minecraft username to import each bot's skin from |
 
 Bots persist like players: inventories/positions in vanilla playerdata,
 team state (base, farm, portals, progression) in `<world>/botcraft/state.json`.
@@ -90,28 +93,47 @@ team state (base, farm, portals, progression) in `<world>/botcraft/state.json`.
 Tasks for `task`: `idle`, `gather`, `mine`, `farm`, `build`, `explore`,
 `sleep`, `deposit`, `combat`, `eat`, `goto`.
 
-### `/tell` — command any number of bots at once
+### `/botcraft tell` — command any number of bots at once
 
 ```
-/tell <bots> <task> [x y z]
-/tell <bots> say <message...>
-/tell <bots> clear
+/botcraft tell <bots> <task> [x y z]
+/botcraft tell <bots> say <message...>
+/botcraft tell <bots> clear
 ```
 
 `<bots>` accepts: a name (`Ada`), several names (`Ada,Babbage`), everyone
 (`all` or `*`), a **count** (`3` = first three bots), or a **range**
-(`2-4` = bots #2–#4 in config order).
+(`2-4` = bots #2–#4 in config order). (Under `/botcraft` because vanilla
+already owns bare `/tell` for whispering.)
 
 Examples:
 
 ```
-/tell all sleep
-/tell 2 gather
-/tell Ada,Babbage goto 100 64 200
-/tell 2-4 farm
-/tell all say hello!
-/tell all clear
+/botcraft tell all sleep
+/botcraft tell 2 gather
+/botcraft tell Ada,Babbage goto 100 64 200
+/botcraft tell 2-4 farm
+/botcraft tell all say hello!
+/botcraft tell all clear
 ```
+
+Bots also chatter on their own: they announce task changes ("Building at the
+base", "Strip mining for valuables", "Fighting!"), greetings, deaths and
+respawns in chat, throttled so it stays readable (toggle: `chattyBots`).
+
+## Pause-menu settings screen
+
+Press Esc in-game: a **BotCraft Settings** button sits at the bottom of the
+pause menu. It opens a screen where you can, per bot slot:
+
+- **rename** the bot (their inventory/playerdata migrates to the new name),
+- **change the name colour** (tab list + nameplate, click to cycle),
+- **import a skin** by typing any Minecraft username (fetched from Mojang;
+  empty = default skin),
+
+plus bot count, auto-spawn, chatty bots and debug toggles. In singleplayer
+changes apply to the running world instantly; on a remote server, edit
+`config/botcraft.json` on the server instead.
 
 ## Building from source
 

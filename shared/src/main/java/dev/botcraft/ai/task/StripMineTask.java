@@ -24,6 +24,7 @@ public final class StripMineTask extends BaseTask {
     private int minedForward;
     private BlockPos sideTarget;
     private boolean descending = true;
+    private int startY = Integer.MIN_VALUE;
 
     public StripMineTask(int targetDepthY, int length, Direction direction) {
         super(3600, true);
@@ -69,8 +70,14 @@ public final class StripMineTask extends BaseTask {
 
         BlockPos feet = player.blockPosition();
 
-        // phase 1: descend a staircase (mine below-forward, step down) until deep enough
-        if (descending && feet.getY() > targetDepthY + 2) {
+        if (startY == Integer.MIN_VALUE) {
+            startY = feet.getY();
+        }
+        // phase 1: descend a staircase (mine below-forward, step down) until deep enough.
+        // Cap the descent per run: from a mountain spawn the absolute target could be
+        // 150+ blocks down; tunnel at a shallower depth instead and deepen on later runs.
+        int descendFloor = Math.max(targetDepthY + 2, startY - 34);
+        if (descending && feet.getY() > descendFloor) {
             BlockPos belowFwd = feet.relative(direction).below();
             BlockPos fwdFeet = feet.relative(direction);
             BlockState belowState = level.getBlockState(belowFwd);

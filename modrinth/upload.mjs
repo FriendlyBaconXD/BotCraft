@@ -1,7 +1,8 @@
 // Creates/updates the BotCraft Modrinth project and uploads both version jars.
 // Usage:  $env:MODRINTH_TOKEN = "..."   (modrinth.com -> Settings -> API tokens)
 //         node modrinth/upload.mjs
-// If a project with slug "botcraft" exists it is reused; otherwise one is created.
+// If a project with slug "botcraft" exists it is reused; otherwise a draft is created.
+// Versions are uploaded separately (Modrinth requires drafts first, review after).
 import { readFileSync, existsSync } from 'fs';
 
 const TOKEN = process.env.MODRINTH_TOKEN;
@@ -26,33 +27,30 @@ async function main() {
   try { project = await api('/project/botcraft'); } catch { project = null; }
   if (!project) {
     const description = readFileSync(new URL('./description.md', import.meta.url), 'utf8');
-    project = await api('/project', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        slug: 'botcraft',
-        title: 'BotCraft',
-        description: 'Autonomous bot players that gather, build, farm, explore dimensions and fight bosses. 1.21.1 + 26.4.1 (Fabric).',
-        body: description,
-        categories: ['technology', 'adventure', 'utility'],
-        client_side: 'both',
-        server_side: 'both',
-        loaders: ['fabric'],
-        game_versions: ['1.21.1', '26.4.1'],
-        status: 'draft',
-        license_id: 'MIT',
-      }),
-    });
-    console.log('created project', project.id, project.slug);
-    // icon
+    const form = new FormData();
+    form.append('data', JSON.stringify({
+      slug: 'botcraft',
+      title: 'BotCraft',
+      description: 'Autonomous bot players that gather, build, farm, explore dimensions and fight bosses. 1.21.1 + 26.4.1 (Fabric).',
+      body: description,
+      categories: ['technology', 'adventure', 'utility'],
+      client_side: 'required',
+      server_side: 'required',
+      loaders: ['fabric'],
+      game_versions: ['1.21.1', '26.4.1'],
+      license_id: 'MIT',
+      is_draft: true,
+      initial_versions: [],
+    }));
     const iconPath = new URL('../assets/icon.png', import.meta.url);
     if (existsSync(iconPath)) {
-      const form = new FormData();
-      form.append('ext', 'png');
       form.append('icon', new Blob([readFileSync(iconPath)], { type: 'image/png' }), 'icon.png');
-      const res = await fetch(`${API}/project/${project.id}/icon`, { method: 'POST', headers, body: form });
-      console.log('icon upload:', res.status);
     }
+    const res = await fetch(`${API}/project`, { method: 'POST', headers, body: form });
+    const text = await res.text();
+    if (!res.ok) throw new Error(`POST /project -> ${res.status}: ${text.slice(0, 400)}`);
+    project = JSON.parse(text);
+    console.log('created draft project', project.id, project.slug);
   } else {
     console.log('reusing project', project.id, project.slug);
   }
@@ -68,18 +66,21 @@ async function main() {
       name: b.name,
       version_number: b.versionNumber,
       version_type: 'release',
-      changelog: 'Initial release: autonomous bot players (gather/build/farm/dimensions/bosses), /botcraft + /botcraft tell commands, Create bridge.',
+      changelog: 'Initial release: autonomous bot players (gather/build/farm/dimensions/bosses), /botcraft + /botcraft tell commands, Create bridge, pause-menu settings (names/colours/skins), bots chat about their tasks.',
       game_versions: b.gameVersions,
       loaders: ['fabric'],
       featured: false,
       project_id: project.id,
+      dependencies: [],
+      file_parts: ['primary'],
     };
     form.append('data', JSON.stringify(meta));
     form.append('primary', new Blob([readFileSync(b.file)], { type: 'application/java-archive' }), b.file.split('/').pop());
     const res = await fetch(`${API}/version`, { method: 'POST', headers, body: form });
-    console.log(b.versionNumber, 'upload:', res.status, (await res.text()).slice(0, 200));
+    console.log(b.versionNumber, 'upload:', res.status, (await res.text()).slice(0, 240));
   }
   console.log('done. Project (draft): https://modrinth.com/mod/' + project.slug);
+  console.log('Submit for review from the Modrinth dashboard when ready.');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

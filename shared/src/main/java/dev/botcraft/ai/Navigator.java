@@ -148,7 +148,11 @@ public final class Navigator {
 
         boolean jump = false;
         boolean inWater = player.isInWater();
-        if (inWater && wp.getY() > feet.getY()) {
+        boolean headUnderwater = inWater && BlockUtil.isWater(player.level(),
+                BlockPos.containing(player.getEyePosition()));
+        if (headUnderwater) {
+            jump = true; // bob to the surface so bots don't drown crossing lakes
+        } else if (inWater && wp.getY() > feet.getY()) {
             jump = true; // swim up
         } else if (wp.getY() > feet.getY() && player.onGround() && h < 1.8) {
             jump = true; // step/climb up
