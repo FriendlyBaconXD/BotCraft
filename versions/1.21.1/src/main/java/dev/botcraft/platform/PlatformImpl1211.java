@@ -305,4 +305,24 @@ final class PlatformImpl1211 implements Platform {
         } catch (Throwable ignored) {
         }
     }
+
+    @Override
+    public java.nio.file.Path configDir() {
+        return FabricLoader.getInstance().getConfigDir();
+    }
+
+    @Override
+    public void registerLifecycle(java.util.function.Consumer<MinecraftServer> onStarted,
+                                  java.util.function.Consumer<MinecraftServer> onTick,
+                                  java.util.function.Consumer<MinecraftServer> onStopping) {
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STARTED.register(onStarted::accept);
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents.END_SERVER_TICK.register(onTick::accept);
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STOPPING.register(onStopping::accept);
+    }
+
+    @Override
+    public void registerCommands(java.util.function.Consumer<com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack>> registrar) {
+        net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback.EVENT
+                .register((dispatcher, registryAccess, environment) -> registrar.accept(dispatcher));
+    }
 }

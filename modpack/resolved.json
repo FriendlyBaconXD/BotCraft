@@ -1,0 +1,3825 @@
+[
+  {
+    "slug": "apotheosis",
+    "title": "apotheosis",
+    "project_id": "rqFWfVlz",
+    "version_id": "HmPKjBaR",
+    "version_number": "1.21.1-8.9.1",
+    "file": "https://cdn.modrinth.com/data/rqFWfVlz/versions/HmPKjBaR/Apotheosis-1.21.1-8.9.1.jar",
+    "filename": "Apotheosis-1.21.1-8.9.1.jar",
+    "sha1": "ae3e3506ab7a4de8e3e8a01c93f5a28f7aa71b88",
+    "sha512": "6925c115b97c5cd57e62b410167fc576a1f058aaf2c3a25d262bd335ffd2ede65d840d0bcc6ea99d30eb809059f85f530b8db5513aca2ee14c2a04966924e7dd",
+    "size": 7292376,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "pL8MtgqY",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "DfxVkOAO",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "mH8wdmqr",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "UVtY3ZAC",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "tCkE8p2N",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "DGaH8Rh0",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "nU0bVIaL",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "nvQzSEkH",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "DGaH8Rh0",
+    "title": "DGaH8Rh0",
+    "project_id": "DGaH8Rh0",
+    "version_id": "64fZbLnj",
+    "version_number": "1.21.1-2.11.0",
+    "file": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/64fZbLnj/ApothicAttributes-1.21.1-2.11.0.jar",
+    "filename": "ApothicAttributes-1.21.1-2.11.0.jar",
+    "sha1": "7ff0e452e10cb582c188626a413037e63db9ca04",
+    "sha512": "568580e68016161151fc0254fb0da949b42cf285fa2bf7c3aec1cd320405c430483e9eb990aaddef537bfac4aa4beb21db82fbff9249131e05b15063b6839611",
+    "size": 319609,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "tCkE8p2N",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "pL8MtgqY",
+    "title": "pL8MtgqY",
+    "project_id": "pL8MtgqY",
+    "version_id": "JAQJkLJ1",
+    "version_number": "1.21.1-1.6.4",
+    "file": "https://cdn.modrinth.com/data/pL8MtgqY/versions/JAQJkLJ1/ApothicEnchanting-1.21.1-1.6.4.jar",
+    "filename": "ApothicEnchanting-1.21.1-1.6.4.jar",
+    "sha1": "d88e75b60e97dae8054ee10f3a92aa2bb812b8b9",
+    "sha512": "b560ed61810030472c42fa39e6199b1db07c19baba8f78d98b44ab3e1d00a1bebff5f69942bd076fea9754f63940df920cfb19906073b77bcc459bb8d88575de",
+    "size": 5422885,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "DGaH8Rh0",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "tCkE8p2N",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "DfxVkOAO",
+    "title": "DfxVkOAO",
+    "project_id": "DfxVkOAO",
+    "version_id": "pWfxcfO2",
+    "version_number": "1.21.1-1.4.0",
+    "file": "https://cdn.modrinth.com/data/DfxVkOAO/versions/pWfxcfO2/ApothicSpawners-1.21.1-1.4.0.jar",
+    "filename": "ApothicSpawners-1.21.1-1.4.0.jar",
+    "sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+    "sha512": "2fdd49cdb3e6610846c3a746ab0730d6d49412eaf8c21e3d0b9d588d80c8cd1a1d0b7e19ade7fc86fd699ac02e270e5fa01fb5cf106d24a7740692ecc1ad8820",
+    "size": 129784,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "tCkE8p2N",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "appleskin",
+    "title": "appleskin",
+    "project_id": "EsAfCjCV",
+    "version_id": "uAKA6Laj",
+    "version_number": "3.0.9+mc1.21",
+    "file": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+    "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+    "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+    "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
+    "size": 75804,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "applied-mekanistics",
+    "title": "applied-mekanistics",
+    "project_id": "IiATswDj",
+    "version_id": "TpUCzFaW",
+    "version_number": "1.6.3",
+    "file": "https://cdn.modrinth.com/data/IiATswDj/versions/TpUCzFaW/Applied-Mekanistics-1.6.3.jar",
+    "filename": "Applied-Mekanistics-1.6.3.jar",
+    "sha1": "bec4a47269ec23bca2329742e13409bfde69c5c3",
+    "sha512": "1a693c3c05862805bd88cf1265fd4b9b98b2da4efe986c9ff26efa0e675df14373983ffdf7ededb26f07864b6702fabc299ac1a06fb8fa35de0b341b596dbf9b",
+    "size": 149709,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Ce6I4WUE",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "XxWD5pD3",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "XxWD5pD3",
+    "title": "XxWD5pD3",
+    "project_id": "XxWD5pD3",
+    "version_id": "7Ac6mXbf",
+    "version_number": "19.2.20",
+    "file": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+    "filename": "appliedenergistics2-19.2.20.jar",
+    "sha1": "6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28",
+    "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
+    "size": 8242323,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "nfn13YXA",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nvQzSEkH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Ck4E7v7R",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "6AQIaxuO",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "tq47Uqpn",
+        "file_name": null,
+        "dependency_type": "incompatible"
+      },
+      {
+        "version_id": null,
+        "project_id": "fRiHVvU7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "architectury-api",
+    "title": "architectury-api",
+    "project_id": "lhGA9TYQ",
+    "version_id": "xGfBrBzj",
+    "version_number": "13.0.12+neoforge",
+    "file": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+    "filename": "architectury-13.0.12-neoforge.jar",
+    "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+    "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+    "size": 584731,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "ars-nouveau",
+    "title": "ars-nouveau",
+    "project_id": "TKB6INcv",
+    "version_id": "QdnXYimH",
+    "version_number": "5.14.0",
+    "file": "https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar",
+    "filename": "ars_nouveau-1.21.1-5.14.0.jar",
+    "sha1": "34172009aa3bdef9449e863c4223fdbe947a891d",
+    "sha512": "b0b378a1178cd339f0278cce2352a950300738510efb3070b9c91cd3df420948fd35f7c6a0dfec5937cb1f39680bf744b1936928054e130cb99ec670c73bf62a",
+    "size": 19964709,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "artifacts",
+    "title": "artifacts",
+    "project_id": "P0Mu4wcQ",
+    "version_id": "lMfuK0o7",
+    "version_number": "13.2.5",
+    "file": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
+    "filename": "artifacts-neoforge-13.2.5.jar",
+    "sha1": "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+    "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
+    "size": 1086922,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "jtmvUHXj",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "9s6osm5g",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "b1ZV3DIJ",
+    "title": "b1ZV3DIJ",
+    "project_id": "b1ZV3DIJ",
+    "version_id": "dJgL278E",
+    "version_number": "4.0.6",
+    "file": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar",
+    "filename": "athena-neoforge-1.21.1-4.0.6.jar",
+    "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b",
+    "sha512": "ab40a306a26ce834daae921a1e87768cd2538a4bfe27a4480f97af854084cc334e7416b1bd0b7583834a32a86951283f29fd4b1df7b98a967a6b26a3ec05e2cf",
+    "size": 99944,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "balm",
+    "title": "balm",
+    "project_id": "MBAkmtvl",
+    "version_id": "b9HO7oBA",
+    "version_number": "21.0.68+neoforge-1.21.1",
+    "file": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+    "filename": "balm-neoforge-1.21.1-21.0.68.jar",
+    "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+    "sha512": "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760",
+    "size": 786009,
+    "environment": "client_or_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "iHLDc0eo",
+    "title": "iHLDc0eo",
+    "project_id": "iHLDc0eo",
+    "version_id": "uPFbnD32",
+    "version_number": "2101.1.0-build.5",
+    "file": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
+    "filename": "better-advanced-tooltips-2101.1.0-build.5.jar",
+    "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50",
+    "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
+    "size": 37653,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "biomes-o-plenty",
+    "title": "biomes-o-plenty",
+    "project_id": "HXF82T3G",
+    "version_id": "BtZKRp69",
+    "version_number": "21.1.0.14",
+    "file": "https://cdn.modrinth.com/data/HXF82T3G/versions/BtZKRp69/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+    "filename": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+    "sha1": "294ae397c011980623bf155f9dfce82bb81865a0",
+    "sha512": "1569d9ed5b619f99d61a7cf1b2d886b278df2905b3ce9324f8e7a17c5c960312ec681cc06f1ad96644bde2cdc60440d8be9952f0ee0f84f7937210f46fbb21d7",
+    "size": 22338156,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "s3dmwKy5",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "kkmrDlKT",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "uy4Cnpcm",
+    "title": "uy4Cnpcm",
+    "project_id": "uy4Cnpcm",
+    "version_id": "1sdJl7J1",
+    "version_number": "21.1.81",
+    "file": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "filename": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+    "sha512": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214",
+    "size": 328813,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "bountiful",
+    "title": "bountiful",
+    "project_id": "BpwWFOVM",
+    "version_id": "swTb6NU9",
+    "version_number": "8.0.0-beta.2",
+    "file": "https://cdn.modrinth.com/data/BpwWFOVM/versions/swTb6NU9/bountiful-neoforge-8.0.0-beta.2.jar",
+    "filename": "bountiful-neoforge-8.0.0-beta.2.jar",
+    "sha1": "8c1786d2850bd15c3a2dd0f50fccfda09125faa5",
+    "sha512": "a30c55813348a1f1f2869996e627f7357b9a47de478c477ef02b767d36a33f4ffad8836c60974146d4c6be3e75e42eba9285a84ad95e544c6f0549a12ceb08fb",
+    "size": 721006,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "brewin-and-chewin",
+    "title": "brewin-and-chewin",
+    "project_id": "hIu9KJTT",
+    "version_id": "MbcR48Ou",
+    "version_number": "4.5.0+1.21.1-neoforge",
+    "file": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+    "filename": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+    "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+    "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
+    "size": 1575450,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "carry-on",
+    "title": "carry-on",
+    "project_id": "joEfVgkn",
+    "version_id": "2Zp8DMwR",
+    "version_number": "2.2.8",
+    "file": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
+    "filename": "carryon-neoforge-1.21.1-2.2.8.jar",
+    "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+    "sha512": "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe",
+    "size": 370879,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "chipped",
+    "title": "chipped",
+    "project_id": "BAscRYKm",
+    "version_id": "eqVowbGc",
+    "version_number": "4.0.2",
+    "file": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
+    "filename": "chipped-neoforge-1.21.1-4.0.2.jar",
+    "sha1": "6f5395f58139802edfde7cb9170279f92f291971",
+    "sha512": "f3083b01267e7c674c4b42f45a317c93ee7723443cba2051fe5bc593638b533b0fe90699e2101661c934dff458eab693cce4e188533bfe977778c249563a2fa5",
+    "size": 15020578,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "b1ZV3DIJ",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "G1hIVOrD",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "chunky",
+    "title": "chunky",
+    "project_id": "fALzjamp",
+    "version_id": "LuFhm4eU",
+    "version_number": "1.4.23",
+    "file": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+    "filename": "Chunky-NeoForge-1.4.23.jar",
+    "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+    "sha512": "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7",
+    "size": 340572,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "cloth-config",
+    "title": "cloth-config",
+    "project_id": "9s6osm5g",
+    "version_id": "hKRoaPL6",
+    "version_number": "15.0.166+neoforge",
+    "file": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+    "filename": "cloth-config-15.0.166-neoforge.jar",
+    "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+    "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+    "size": 1164704,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "clumps",
+    "title": "clumps",
+    "project_id": "Wnxd13zP",
+    "version_id": "jo7lDoK4",
+    "version_number": "19.0.0.1",
+    "file": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "filename": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+    "sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+    "size": 18382,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "collective",
+    "title": "collective",
+    "project_id": "e0M1UDsY",
+    "version_id": "U8IXsFNj",
+    "version_number": "1.21.1-9.7-fabric+forge+neo",
+    "file": "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar",
+    "filename": "collective-1.21.1-9.7.jar",
+    "sha1": "ccf9e3ee999610e4aa74e633791215a366e5345b",
+    "sha512": "8c28f97d23e9cf46ca72ae8789ead0ca14ddbd39ac1dcbbfa509d42806e794203401cdb01eef0e78952089a6621b18a4f9dfa2f8e4f917f7147a73cba3ea13a2",
+    "size": 1801799,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "controlling",
+    "title": "controlling",
+    "project_id": "xv94TkTM",
+    "version_id": "oxEkNE0l",
+    "version_number": "19.0.7",
+    "file": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+    "filename": "Controlling-neoforge-1.21.1-19.0.7.jar",
+    "sha1": "64b06920d5af018ae39f95fb32543e25f620e093",
+    "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
+    "size": 77540,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "fuuu3xnx",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "create-power-loader",
+    "title": "create-power-loader",
+    "project_id": "wPQ6GgFE",
+    "version_id": "3Y4r0ItR",
+    "version_number": "2.0.5-mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar",
+    "filename": "create_power_loader-2.0.5-mc1.21.1.jar",
+    "sha1": "5bd3ecef6fc66985e6fdf416706c98fb774ba03d",
+    "sha512": "e4f06cfe79eafa538a2edf45d0b173051475f2a20d6c2352668f6980f4433078f2cdd8ffdd047984c30dfd903142ea37eadde48ff71a3892f18154662f20eb57",
+    "size": 442369,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "create",
+    "title": "create",
+    "project_id": "LNytGWDc",
+    "version_id": "UjX6dr61",
+    "version_number": "6.0.10+mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+    "filename": "create-1.21.1-6.0.10.jar",
+    "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+    "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+    "size": 19123767,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "create-aeronautics",
+    "title": "create-aeronautics",
+    "project_id": "oWaK0Q19",
+    "version_id": "demX2roU",
+    "version_number": "1.3.3+mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/oWaK0Q19/versions/demX2roU/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "filename": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+    "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
+    "sha512": "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8",
+    "size": 33133981,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "T9PomCSv",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "create-central-kitchen",
+    "title": "create-central-kitchen",
+    "project_id": "btq68HMO",
+    "version_id": "qZxkZR8W",
+    "version_number": "2.6.2b",
+    "file": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar",
+    "filename": "create-central-kitchen-2.6.2b.jar",
+    "sha1": "796355e592455c84c4eee8b7cd998734a9500c0d",
+    "sha512": "d4d0a383b5288a7272392ae475d67bc947cd019bc627612bd01992f5ecd702bda078fe75302b83c9619eb26a754195e9ef5f2212cb200eef802bb7d49c255358",
+    "size": 511818,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "foa4fGIH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "AsUUCoXX",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "dzb1a5WV",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "8EEEXOzj",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "YttyNOFA",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "create-enchantment-industry",
+    "title": "create-enchantment-industry",
+    "project_id": "JWGBpFUP",
+    "version_id": "L6VSDdC4",
+    "version_number": "2.5.4b",
+    "file": "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar",
+    "filename": "create-enchantment-industry-2.5.4b.jar",
+    "sha1": "48be078caf6be2b3e43787418625618dc39b7ae1",
+    "sha512": "c3d8511f5eec5a4ec7240f69cf6952038d72d4e32b48a0ace7b10d729a4073c1181e6dbcb2f1a1841480e5fc7bc7da3833b8ed4793dd0c3cc057eb8ac488eb3d",
+    "size": 1607432,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "dzb1a5WV",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "dzb1a5WV",
+    "title": "dzb1a5WV",
+    "project_id": "dzb1a5WV",
+    "version_id": "b0u9vk8C",
+    "version_number": "1.11.9",
+    "file": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+    "filename": "CreateDragonsPlus-1.11.9.jar",
+    "sha1": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
+    "sha512": "43299e49afe7132515aa8ad545b8c9566d90f12cfb39456b3d6e1ebc8e03f05787fbc420e7cc9495df4d6b585d13e7a4c4c7385f82f20aeb829c9491b725af53",
+    "size": 1085674,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "cl223EMc",
+    "title": "cl223EMc",
+    "project_id": "cl223EMc",
+    "version_id": "Sduz0AWP",
+    "version_number": "neoforge-1.21.1-3.1.7",
+    "file": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+    "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+    "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+    "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+    "size": 583525,
+    "environment": "server_only_client_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "9s6osm5g",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "Rw1NrDzF",
+    "title": "Rw1NrDzF",
+    "project_id": "Rw1NrDzF",
+    "version_id": "8421rqFF",
+    "version_number": "8.0.16",
+    "file": "https://cdn.modrinth.com/data/Rw1NrDzF/versions/8421rqFF/Cucumber-1.21.1-8.0.16.jar",
+    "filename": "Cucumber-1.21.1-8.0.16.jar",
+    "sha1": "0e97553af44d39d1976fe6feb4baf1c30c6b2f06",
+    "sha512": "fbc63f23f827061b2a45f33a3867e105268b5a51d9ca92ba3bacd2e2a0af847eb4c367e726a62a455b841e503f8ce73ea9e180285670ddf3ec18a8ba4e72da7d",
+    "size": 275588,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "cultural-delights",
+    "title": "cultural-delights",
+    "project_id": "YttyNOFA",
+    "version_id": "1KxbKFYC",
+    "version_number": "0.19.9-1.21.1",
+    "file": "https://cdn.modrinth.com/data/YttyNOFA/versions/1KxbKFYC/culturaldelights-1.21.1-0.19.9.jar",
+    "filename": "culturaldelights-1.21.1-0.19.9.jar",
+    "sha1": "f2e221d05bbab579190ff845c427b42210ce6b3b",
+    "sha512": "79c664b471a135a699322b36cf3c646e9c702502c205e828c29cd660406a1054b025061619a6b09e46d08777799d65693e0bd83cfb0b0c37395cbadcd7ca780b",
+    "size": 1007086,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "fFEIiSDQ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "EsAfCjCV",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "R2OftAxM",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "fRiHVvU7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "QC7N8ljN",
+        "file_name": null,
+        "dependency_type": "incompatible"
+      }
+    ]
+  },
+  {
+    "slug": "curios",
+    "title": "curios",
+    "project_id": "vvuO3ImH",
+    "version_id": "8lywiRts",
+    "version_number": "9.6.1+1.21.1",
+    "file": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+    "filename": "curios-neoforge-9.6.1+1.21.1.jar",
+    "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
+    "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
+    "size": 411934,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "Z9DM0LJ4",
+    "title": "Z9DM0LJ4",
+    "project_id": "Z9DM0LJ4",
+    "version_id": "u6Jwf5z8",
+    "version_number": "1.21.1-1.30.5-1336",
+    "file": "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/u6Jwf5z8/cyclopscore-1.21.1-neoforge-1.30.5-1336.jar",
+    "filename": "cyclopscore-1.21.1-neoforge-1.30.5-1336.jar",
+    "sha1": "5b4154c192b48b5d7a72f03dfe7228e96b383c1a",
+    "sha512": "1a7677114879f7d2a8b87569b1c701356aa519c59ced225ccb6a593b844fc57a760e37d8fe929f2cc9e64b1f2e3c974ad593cfc9e5f7b4b650d24e63ca7f05b6",
+    "size": 1176180,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "create-design-n-decor",
+    "title": "create-design-n-decor",
+    "project_id": "x49wilh8",
+    "version_id": "uQsIRky8",
+    "version_number": "2.2b",
+    "file": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+    "filename": "Design-n-Decor-1.21.1-2.2b.jar",
+    "sha1": "ff5f0411a3d82e15d69b65617128f6d54e818e1b",
+    "sha512": "d888553c8a254c3654f8da2ae2cae0bb642594546c71988739c93bf6b18668145e0ce5b1c20ae0544b9b6019f17e4da944bd5bc17e4c6b73e7f1374cfa2c9db9",
+    "size": 6329899,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "dungeons-and-taverns",
+    "title": "dungeons-and-taverns",
+    "project_id": "tpehi7ww",
+    "version_id": "BYUUUeZA",
+    "version_number": "v4.4.4+mod",
+    "file": "https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar",
+    "filename": "dungeons-and-taverns-v4.4.4.jar",
+    "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3",
+    "sha512": "83069dc336bcc212059f753923373d9522aa5953bf4b4fe2a8cfa666b4e28d2d017daa66c4b35e315c3be8d1ad60c2872879dd47cc1f47665ebbfd102da76976",
+    "size": 24859622,
+    "environment": "unknown",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "embeddium",
+    "title": "embeddium",
+    "project_id": "sk9rgfiA",
+    "version_id": "J7b96IEd",
+    "version_number": "1.0.15+mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/sk9rgfiA/versions/J7b96IEd/embeddium-1.0.15%2Bmc1.21.1.jar",
+    "filename": "embeddium-1.0.15+mc1.21.1.jar",
+    "sha1": "56063839172a000d079272794bad366f2ad4cbbd",
+    "sha512": "d073cf52dcf2aeec3ac9f746d4571c7b4b1ad746fa11d4bcc5a21a264ae3119ac6d341d08cc9a70042cf0ddffc3b3ef3329ed30217035d4551c9d6788b6dc1e6",
+    "size": 1048745,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "4ZqxOvjD",
+        "file_name": null,
+        "dependency_type": "incompatible"
+      },
+      {
+        "version_id": null,
+        "project_id": "S1tndFDa",
+        "file_name": null,
+        "dependency_type": "incompatible"
+      }
+    ]
+  },
+  {
+    "slug": "emotecraft",
+    "title": "emotecraft",
+    "project_id": "pZ2wrerK",
+    "version_id": "fu6N0NgM",
+    "version_number": "2.4.12+1.21.1-forge",
+    "file": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "sha1": "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
+    "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+    "size": 861829,
+    "environment": "client_only_server_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "aRnIEV0F",
+        "file_name": null,
+        "dependency_type": "embedded"
+      },
+      {
+        "version_id": null,
+        "project_id": "gedNE4y2",
+        "file_name": null,
+        "dependency_type": "embedded"
+      }
+    ]
+  },
+  {
+    "slug": "enchantment-descriptions",
+    "title": "enchantment-descriptions",
+    "project_id": "UVtY3ZAC",
+    "version_id": "IktklYWh",
+    "version_number": "21.1.11",
+    "file": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/IktklYWh/enchdesc-neoforge-1.21.1-21.1.11.jar",
+    "filename": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "4d453df785ac21e0e7389cba949f4fa460c3e267",
+    "sha512": "b12eb7f5fe460b865d54c23aee04bb72ea47fd9681d29cf46d96ad672cbe8e5bb5cbce5b87baafc69146aee468c567cf6eeedc42fec08169fb4395c39ef92252",
+    "size": 82648,
+    "environment": "client_only_server_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "uy4Cnpcm",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "aaRl8GiW",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "ends-delight",
+    "title": "ends-delight",
+    "project_id": "yHN0njMr",
+    "version_id": "YTApg6Hl",
+    "version_number": "2.6.1+neoforge.1.21.1",
+    "file": "https://cdn.modrinth.com/data/yHN0njMr/versions/YTApg6Hl/ends_delight-2.6.1%2Bneoforge.1.21.1.jar",
+    "filename": "ends_delight-2.6.1+neoforge.1.21.1.jar",
+    "sha1": "0613a535d82b7a3d51d0caf0e04b082cb4c062e9",
+    "sha512": "1cb6893f285ce3bc3b2ab19e355ca14bb409e2b078e202ee273e722357494a68b156be097cbd3ceae860e985787fe37b053446bc1258884e831d7b01b4ad76a9",
+    "size": 258124,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": "9gp7w8NC",
+        "project_id": "R2OftAxM",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "entity-model-features",
+    "title": "entity-model-features",
+    "project_id": "4I1XuqiY",
+    "version_id": "u8G9bycc",
+    "version_number": "3.3.17-neoforge-1.21",
+    "file": "https://cdn.modrinth.com/data/4I1XuqiY/versions/u8G9bycc/entity_model_features-3.3.17-1.21-neoforge.jar",
+    "filename": "entity_model_features-3.3.17-1.21-neoforge.jar",
+    "sha1": "bbca9976182ba16331d49017c81d98465b229c41",
+    "sha512": "e6a368ef15e409980f8636505908d9c86f80bb0ebc851a1e1e3c7d3cbd8cce966aa03e1dc13881074a8c6ce89c1d33a68ee3192f61212a39e42642779de5e611",
+    "size": 678933,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "BVzZfTc1",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "BVzZfTc1",
+    "title": "BVzZfTc1",
+    "project_id": "BVzZfTc1",
+    "version_id": "B3V6gc0V",
+    "version_number": "7.2.11-neoforge-1.21",
+    "file": "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar",
+    "filename": "entity_texture_features-7.2.11-1.21-neoforge.jar",
+    "sha1": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
+    "sha512": "f9a1ca6d8116d3d201cfcb756f261ee844e57daab4306db6913b64be88c12bb0b0ed52b087caf0d47f04733351244d859627ee91f9cf1d225b41e03fe92b635c",
+    "size": 837144,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "entityculling",
+    "title": "entityculling",
+    "project_id": "NNAgCjsB",
+    "version_id": "pp9lpd91",
+    "version_number": "1.12.3",
+    "file": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+    "filename": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+    "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+    "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f",
+    "size": 1526850,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "evilcraft",
+    "title": "evilcraft",
+    "project_id": "3ANq2btA",
+    "version_id": "Xq3b1K2q",
+    "version_number": "1.21.1-1.2.103",
+    "file": "https://cdn.modrinth.com/data/3ANq2btA/versions/Xq3b1K2q/evilcraft-1.21.1-neoforge-1.2.103.jar",
+    "filename": "evilcraft-1.21.1-neoforge-1.2.103.jar",
+    "sha1": "ca1fdffb09463d3ef9fce96d4f1aa0a5da7a5f8e",
+    "sha512": "10d3b323b695bcce153ef4dacad7c78c7589b03ddb5ef38c17463ec086b6066c033a84f243ecd4064dcc64ef8a8f9511d33a37b32050cc32dbd553353e032049",
+    "size": 2858567,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Z9DM0LJ4",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "extended-ae",
+    "title": "extended-ae",
+    "project_id": "JiOqfoFM",
+    "version_id": "bC302UUP",
+    "version_number": "1.21-2.2.35-neoforge",
+    "file": "https://cdn.modrinth.com/data/JiOqfoFM/versions/bC302UUP/ExtendedAE-1.21-2.2.35-neoforge.jar",
+    "filename": "ExtendedAE-1.21-2.2.35-neoforge.jar",
+    "sha1": "e3521ca2567fabe0f0131cc923ec94dd99d6fa7b",
+    "sha512": "e5b76a50802087d999bf6c113bc635e8ade9f20e06f4d3276a144f4eaa3090fc3b6c67b9b6a1f7d0d036e48e69f601114a0cc92c5a8d45953f895718f806348c",
+    "size": 5578031,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "UhW5uCKw",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "XxWD5pD3",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "Ck4E7v7R",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "gJiy6dk4",
+    "title": "gJiy6dk4",
+    "project_id": "gJiy6dk4",
+    "version_id": "z7npcqAM",
+    "version_number": "2.0.3.5",
+    "file": "https://cdn.modrinth.com/data/gJiy6dk4/versions/z7npcqAM/ezactions-neoforge-1.21.1-2.0.3.5.jar",
+    "filename": "ezactions-neoforge-1.21.1-2.0.3.5.jar",
+    "sha1": "df2234c19d6a0df369c8954c6282ecf71d60dc77",
+    "sha512": "669ba403fe827463b8507853acba2c2c17b044cde754a5565c03d088b561ed10ebc74b76a5987c6c1143d57c0a1b7d721e6b7394829cde18dcc5946fe425c6f3",
+    "size": 498920,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "8hDz9Joi",
+    "title": "8hDz9Joi",
+    "project_id": "8hDz9Joi",
+    "version_id": "GZHnH0dz",
+    "version_number": "1.0.3.3",
+    "file": "https://cdn.modrinth.com/data/8hDz9Joi/versions/GZHnH0dz/ezemeraldpouch-neoforge-1.21.1-1.0.3.3.jar",
+    "filename": "ezemeraldpouch-neoforge-1.21.1-1.0.3.3.jar",
+    "sha1": "94574d22db1fa5013616be13a20a9612a08cdbe7",
+    "sha512": "ba375f3548f2eb5620626c6939e8198badcf5f16e86c8880bfc291e6aff54bf57dba68a805cba562fcbd648f1d04de31999eda0dad86fbfcff9743296327b0bf",
+    "size": 78772,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "farmers-delight",
+    "title": "farmers-delight",
+    "project_id": "R2OftAxM",
+    "version_id": "XTVZDOol",
+    "version_number": "1.21.1-1.3.4",
+    "file": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+    "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+    "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+    "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
+    "size": 3160490,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "ferrite-core",
+    "title": "ferrite-core",
+    "project_id": "uXXizFIs",
+    "version_id": "x7kQWVju",
+    "version_number": "7.0.3-neoforge",
+    "file": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+    "filename": "ferritecore-7.0.3-neoforge.jar",
+    "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+    "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+    "size": 121559,
+    "environment": "client_or_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "forbidden-arcanus",
+    "title": "forbidden-arcanus",
+    "project_id": "MdlnLS7Q",
+    "version_id": "fNjxgZPH",
+    "version_number": "2.6.1",
+    "file": "https://cdn.modrinth.com/data/MdlnLS7Q/versions/fNjxgZPH/forbidden_arcanus-2.6.1.jar",
+    "filename": "forbidden_arcanus-2.6.1.jar",
+    "sha1": "1de105be68b88de87a5e6749f320c790d550c120",
+    "sha512": "012a1d5c779a0173a5c76ea79f429486753f040dfe59739bc45fd0817182d705a80110032f024757f0ac51a9bd10c546a11a730899aa9adbf7251a5040472724",
+    "size": 3402083,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "HsdNFinx",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "functional-storage",
+    "title": "functional-storage",
+    "project_id": "cO40ZIg3",
+    "version_id": "FWnouoF2",
+    "version_number": "1.21-1.5.7",
+    "file": "https://cdn.modrinth.com/data/cO40ZIg3/versions/FWnouoF2/functionalstorage-1.21.1-1.5.7.jar",
+    "filename": "functionalstorage-1.21.1-1.5.7.jar",
+    "sha1": "19ed7ed8edfddf26c5fc29fe66084b2c3b313981",
+    "sha512": "703292eb514d09ed34fb4cc889fc424a9816be145a931c29069a24ed6d21f5d9b46f4d8b3b1e224dabbdb95ecafe0fad32ad034debccf6545d89dd17cda634ce",
+    "size": 776635,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "1Ro7m06l",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "galosphere",
+    "title": "galosphere",
+    "project_id": "Kn7xyQ1v",
+    "version_id": "IgULrnXA",
+    "version_number": "1.21.1-1.5.5",
+    "file": "https://cdn.modrinth.com/data/Kn7xyQ1v/versions/IgULrnXA/Galosphere-1.21.1-1.5.5-NeoForge.jar",
+    "filename": "Galosphere-1.21.1-1.5.5-NeoForge.jar",
+    "sha1": "f2c3b139c16ba81cdd6f0df2c51313f4fde32950",
+    "sha512": "2ac38a71cae2adbad3f9891c2ec038b626c384e750f83c535810f1b234e3b78f80863b6089de9fbb92e3ba479a130d9e3d7f64cf6a4f11bd9cb4e01ce5d7e97d",
+    "size": 35545869,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "geckolib",
+    "title": "geckolib",
+    "project_id": "8BmcQJ2H",
+    "version_id": "k7D9pAsm",
+    "version_number": "4.9.6",
+    "file": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+    "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+    "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+    "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+    "size": 639024,
+    "environment": "client_only_server_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "s3dmwKy5",
+    "title": "s3dmwKy5",
+    "project_id": "s3dmwKy5",
+    "version_id": "S2TfWrZR",
+    "version_number": "2.1.0.2",
+    "file": "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+    "filename": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+    "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943",
+    "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32",
+    "size": 90717,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "UhW5uCKw",
+    "title": "UhW5uCKw",
+    "project_id": "UhW5uCKw",
+    "version_id": "pfbmdJ3b",
+    "version_number": "1.21-2.2-neoforge",
+    "file": "https://cdn.modrinth.com/data/UhW5uCKw/versions/pfbmdJ3b/Glodium-1.21-2.2-neoforge.jar",
+    "filename": "Glodium-1.21-2.2-neoforge.jar",
+    "sha1": "9f61a3162665ad0b37f6f268339ac98097af1a87",
+    "sha512": "56a387a1bdaf0146c9a7e14de0aca8b6f53f25d3ba9d46255f142043387282ed9e4fa0011d309e32d9ffe5362b129c07e301226dd4ac11eda9a4f42f27c0b5d1",
+    "size": 61377,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "guard-villagers",
+    "title": "guard-villagers",
+    "project_id": "H1sntfo8",
+    "version_id": "QsyeOCGv",
+    "version_number": "2.4.14",
+    "file": "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar",
+    "filename": "guardvillagers-2.4.14-1.21.1.jar",
+    "sha1": "56481369efaaa58369575972fa5dde6ba17006b2",
+    "sha512": "e12e68247c4dbc3e6c1b89869b3c95f7115a1ed04a3fe14f3d9a25c7cfa99552e9091a420bb314132c5bf33d257a52291f32c807303b3175b0d9827acd3b4edd",
+    "size": 286295,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "Ck4E7v7R",
+    "title": "Ck4E7v7R",
+    "project_id": "Ck4E7v7R",
+    "version_id": "QeYKsstN",
+    "version_number": "21.1.22",
+    "file": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
+    "filename": "guideme-21.1.22.jar",
+    "sha1": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
+    "sha512": "2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24",
+    "size": 9332340,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "item-highlighter",
+    "title": "item-highlighter",
+    "project_id": "cVNW5lr6",
+    "version_id": "AsQ0Y2G9",
+    "version_number": "1.1.11",
+    "file": "https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar",
+    "filename": "Highlighter-1.21-neoforge-1.1.11.jar",
+    "sha1": "22d29eba774530b40a540fdf5ce2d14d89bbe036",
+    "sha512": "41e1d2b3f73cf81b94563f04877528d0076672f95a456e959ca8f72162c8803bb9cf5ad540d1fbd15642a1d974bf11362a6b161003cd0853de050a443458a13b",
+    "size": 30417,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "5faXoLqX",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "5faXoLqX",
+    "title": "5faXoLqX",
+    "project_id": "5faXoLqX",
+    "version_id": "fp4uVyPx",
+    "version_number": "1.3.3",
+    "file": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar",
+    "filename": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+    "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+    "sha512": "3cbdec94307ad66c496be5293a6b0ad1edc7a0eaa5e65a5cbdb584d2bb202bf88b603dae765110ead0e90a1d42fedaf08828787c03d5e703f780e08aaf2fc9bb",
+    "size": 212936,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "illager-invasion",
+    "title": "illager-invasion",
+    "project_id": "jSV9w0J5",
+    "version_id": "9bEpNrvK",
+    "version_number": "v21.1.6-1.21.1-NeoForge",
+    "file": "https://cdn.modrinth.com/data/jSV9w0J5/versions/9bEpNrvK/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+    "filename": "IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+    "sha1": "48bea606f6e3f10e2100349de2c6c65c76c20786",
+    "sha512": "5ad618c60d78ab9196ef386c63d5855f3eab2f90006156b786d5b4f4ea7e6bcc1fd9f61dfa45b7b2df44dd900fe9747c9ac1ccac6fdb11814e2f4a7e53d93107",
+    "size": 2361701,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "QAGBst4M",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "5WeWGLoJ",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "immersive-aircraft",
+    "title": "immersive-aircraft",
+    "project_id": "x3HZvrj6",
+    "version_id": "xO17G766",
+    "version_number": "1.7.0+1.21.1",
+    "file": "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar",
+    "filename": "immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
+    "sha1": "5cf33cd634a88ec5728668bf13421645f11fbbe4",
+    "sha512": "a5dbd47dc22aaaeb7bc0151af98ae8b1c53b41e6fb14ada56586dc721142e51f95a681dff146f2f93df011e63ef74e6cc475be20124713ff2c4134cd2ce66294",
+    "size": 2543237,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "rL5g6raM",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "DOUdJVEm",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "bXX9h73M",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "in-control",
+    "title": "in-control",
+    "project_id": "KpICtuVx",
+    "version_id": "fobJgvIJ",
+    "version_number": "1.21-10.5.0",
+    "file": "https://cdn.modrinth.com/data/KpICtuVx/versions/fobJgvIJ/incontrol-1.21-10.5.0.jar",
+    "filename": "incontrol-1.21-10.5.0.jar",
+    "sha1": "b7d1fceab91e4e80a967e29c9d7f4cd145e0516a",
+    "sha512": "9291bedbde29de10582772921db10fb7125b86791a124c4a5ae928510ba0b3987610d472c2f6961e354d7a21e822a6eb112691fd9fa82ea2a78b44c7a548eabc",
+    "size": 442374,
+    "environment": "server_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "8VDCUS3b",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "iron-chests",
+    "title": "iron-chests",
+    "project_id": "P3iIrPH3",
+    "version_id": "Res1o1zf",
+    "version_number": "1.21-neoforge-16.0.7",
+    "file": "https://cdn.modrinth.com/data/P3iIrPH3/versions/Res1o1zf/ironchest-1.21-neoforge-16.0.7.jar",
+    "filename": "ironchest-1.21-neoforge-16.0.7.jar",
+    "sha1": "7064b4ea349f37d95a6448c3179dc0a2cad0c162",
+    "sha512": "8cd23bf931f3334e1d9c1b0a5fac0e92b022039c4cd01ee0ee95e74310a91588b72a350fb45bf542a242ab2fa271d182721b53a618cf841dd8c56f78ca0e1a97",
+    "size": 305975,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "9nfaJPtX",
+    "title": "9nfaJPtX",
+    "project_id": "9nfaJPtX",
+    "version_id": "UhUo5Pkj",
+    "version_number": "1.21.1-2.5.0",
+    "file": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar",
+    "filename": "irons_lib-1.21.1-2.5.0.jar",
+    "sha1": "bff0d76b0b48ad39f55ffadd560e49f59fef644d",
+    "sha512": "38a3ca43d4056e5d80be54893049bef6d3418af4b6027e94833e2a3cecbae841dcfe77597e99047b9dd334c9b6c5a3898b561466e4e598fb59a83dc7d34ba3ee",
+    "size": 515870,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "irons-spells-n-spellbooks",
+    "title": "irons-spells-n-spellbooks",
+    "project_id": "s4OWxYQQ",
+    "version_id": "ZRR0xe46",
+    "version_number": "1.21.1-3.16.5",
+    "file": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/ZRR0xe46/irons_spellbooks-1.21.1-3.16.5.jar",
+    "filename": "irons_spellbooks-1.21.1-3.16.5.jar",
+    "sha1": "c64909cff66a7ed2ea5e932ca5e65d6cdcf6ad6c",
+    "sha512": "fc8eb198ee072765719ad520a45324ebc35df22b6323d689ae814a033953dd7ed378da713605fc698ac2962cead56f58f3bf5d0e1f0e86604c6fa429fdb7ffec",
+    "size": 14079219,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "gedNE4y2",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "9nfaJPtX",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "8BmcQJ2H",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "jade",
+    "title": "jade",
+    "project_id": "nvQzSEkH",
+    "version_id": "j3kLnyzH",
+    "version_number": "15.11.0+neoforge",
+    "file": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar",
+    "filename": "Jade-1.21.1-NeoForge-15.11.0.jar",
+    "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+    "sha512": "c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4",
+    "size": 738061,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "jei",
+    "title": "jei",
+    "project_id": "u6dRKJwZ",
+    "version_id": "Eynzc0hl",
+    "version_number": "19.76.1.484",
+    "file": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+    "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+    "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+    "sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8",
+    "size": 7104181,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "BOHUKqOz",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "7tEfOcA7",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "kotlin-for-forge",
+    "title": "kotlin-for-forge",
+    "project_id": "ordsPcFz",
+    "version_id": "9ZlVvei8",
+    "version_number": "5.13.0",
+    "file": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+    "filename": "kotlinforforge-5.13.0-all.jar",
+    "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
+    "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+    "size": 7364729,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "kubejs",
+    "title": "kubejs",
+    "project_id": "umyGl7zF",
+    "version_id": "GDXCpKlp",
+    "version_number": "2101.7.2-build.381",
+    "file": "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar",
+    "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
+    "sha1": "b282ba250cdd247f319c016df02ff9e600caadb1",
+    "sha512": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529",
+    "size": 2295092,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "iHLDc0eo",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "sk9knFPE",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "ldlib",
+    "title": "ldlib",
+    "project_id": "B1CBVXHX",
+    "version_id": "KAvbtdoP",
+    "version_number": "mc1.21.1-2.2.52-neoforge",
+    "file": "https://cdn.modrinth.com/data/B1CBVXHX/versions/KAvbtdoP/ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+    "filename": "ldlib2-neoforge-1.21.1-2.2.52-all.jar",
+    "sha1": "3675deb9e890e025faa7d570828afb23067d619d",
+    "sha512": "ed6ff9dbbb917930ff2f9a08a4a2dc92a84489f04479c28a1d4c60a07daf5dade2079b48288781e170e0f1d246e91e7f4c3b935baa644b432a7cb4a7884a1457",
+    "size": 8552421,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "libx",
+    "title": "libx",
+    "project_id": "qEH6GYul",
+    "version_id": "ADxNEmse",
+    "version_number": "1.21.1-6.0.15",
+    "file": "https://cdn.modrinth.com/data/qEH6GYul/versions/ADxNEmse/LibX-1.21.1-6.0.15.jar",
+    "filename": "LibX-1.21.1-6.0.15.jar",
+    "sha1": "2361a1abbb4a55dd729fb90c6df41d31864dacc6",
+    "sha512": "944dd7834cfb88b15de9527c302dc7206d7e8b1e449d97cc605fb6e7225619c68d05ea5ba934f1d1da1bf5ff2a7e79bb990870e886293dc336deeea537e07382",
+    "size": 1263056,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "XaDC71GB",
+    "title": "XaDC71GB",
+    "project_id": "XaDC71GB",
+    "version_id": "cZu4cHY3",
+    "version_number": "1.8.1-neoforge-21.1",
+    "file": "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar",
+    "filename": "lithostitched-1.8.1-neoforge-21.1.jar",
+    "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+    "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
+    "size": 1023751,
+    "environment": "server_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "mahou-tsukai",
+    "title": "mahou-tsukai",
+    "project_id": "7jOxn6qJ",
+    "version_id": "DPzGcAY0",
+    "version_number": "1.36.32",
+    "file": "https://cdn.modrinth.com/data/7jOxn6qJ/versions/DPzGcAY0/mahoutsukai-1.21.1-v1.36.32.jar",
+    "filename": "mahoutsukai-1.21.1-v1.36.32.jar",
+    "sha1": "9b47e64c67c76206461d47041ca0ed34d8c00640",
+    "sha512": "adc16205b292bd86d0ffa67e82e90ae2c02a1b8a31a1888127baa1caca3b86a8221bc7f0823bd7f95d4ce507090ce3e362b1cb10ca78b9f1a0dee4adf4773efa",
+    "size": 5131438,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "malum",
+    "title": "malum",
+    "project_id": "jgzwYsAN",
+    "version_id": "BIbVs1fo",
+    "version_number": "1.8.2",
+    "file": "https://cdn.modrinth.com/data/jgzwYsAN/versions/BIbVs1fo/malum-1.21.1-1.8.2.jar",
+    "filename": "malum-1.21.1-1.8.2.jar",
+    "sha1": "7bea3f874f186a17ad3e271df145c179e81c2a1d",
+    "sha512": "dd9ccc1dea3b090f69f807be3e7a8b99ec6d3d7d6b047e2893cb49ca505860bbf640cf767082c1a32ea403b35e2a9f9d1755327890bbfb2f8778058a9597a99e",
+    "size": 33585331,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "1Zu0uTEE",
+    "title": "1Zu0uTEE",
+    "project_id": "1Zu0uTEE",
+    "version_id": "6g7v21eb",
+    "version_number": "1.21-9.0.23",
+    "file": "https://cdn.modrinth.com/data/1Zu0uTEE/versions/6g7v21eb/mcjtylib-1.21-9.0.23.jar",
+    "filename": "mcjtylib-1.21-9.0.23.jar",
+    "sha1": "6d58e174c7fc52a7dcba579079754ace00d08f16",
+    "sha512": "d13a181c91406ea966efd2c2a1a67053f71da50de96452baebb39fadb05eb70784980d90945f3863e19445eb1699e5c34c07e217f7399f07d7e274bfbe99f69f",
+    "size": 699978,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "macaws-bridges",
+    "title": "macaws-bridges",
+    "project_id": "GURcjz8O",
+    "version_id": "aQ7rY7ng",
+    "version_number": "3.1.2",
+    "file": "https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+    "filename": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+    "sha1": "71ece28129789a2123cf07e79938f488d8675bb2",
+    "sha512": "e98e476324229564132288f0a59bfcc897cff4cda7d12fe218563ca48d382d880662375687c69d1b4619144262ae09cbef130f4330474d8eacd37a21e8e9afb4",
+    "size": 661387,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "macaws-doors",
+    "title": "macaws-doors",
+    "project_id": "kNxa8z3e",
+    "version_id": "u7BRX44F",
+    "version_number": "1.1.5",
+    "file": "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+    "filename": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+    "sha1": "c127904f23db1a641dd9e065ec51c5c177cb4cd7",
+    "sha512": "43ddf00be46af91c009a95392a094f05017155214c46c7980042cbcf871864dc792416497019e688eb558897c87848bd70c282ec4a6d7b268e1ba30389ba987a",
+    "size": 1190404,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "macaws-furniture",
+    "title": "macaws-furniture",
+    "project_id": "dtWC90iB",
+    "version_id": "Z5V3Ps7S",
+    "version_number": "3.4.1",
+    "file": "https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+    "filename": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+    "sha1": "3dccc819f14bcc60b3683edd82ca8c5e64964229",
+    "sha512": "93103f868a6a7b4fa613dbe908bcf83c4aaabf4719057d484d1636c98e6e3defa00d550a8988ff91d4d0a090463c25b898336e675da52c19bd3bd0ce37e053e4",
+    "size": 2080436,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "macaws-windows",
+    "title": "macaws-windows",
+    "project_id": "C7I0BCni",
+    "version_id": "rQUE4LCz",
+    "version_number": "2.4.2",
+    "file": "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+    "filename": "mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+    "sha1": "eb1d3c118acb450cc2fe14c2ce7ce247a1bca60c",
+    "sha512": "7628aa390a689a211013e5856cca1c695729b1faa7e20da16fa1f8a3822d5b569631829e91222caa8f1b27c4a7d28ab49110502551551216de2fb471b6f2549f",
+    "size": 1261268,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "macaws-paintings",
+    "title": "macaws-paintings",
+    "project_id": "okE6QVAY",
+    "version_id": "W9QHKmDh",
+    "version_number": "1.1.0",
+    "file": "https://cdn.modrinth.com/data/okE6QVAY/versions/W9QHKmDh/mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+    "filename": "mcw-paintings-1.1.0-mc1.21.1neoforge.jar",
+    "sha1": "7e637b44624da6a3b7cd6cfd26324c3f116d4da6",
+    "sha512": "3a0680c5282f18e4e35071c24b759eb0b217dac5de98ab2e11a523f04c3a1985c26b4740793f1faeb93313a8c3e7f0df6286b6d895ba45c0d636ec8dc3150410",
+    "size": 179058,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "macaws-roofs",
+    "title": "macaws-roofs",
+    "project_id": "B8jaH3P1",
+    "version_id": "jiXRXiSt",
+    "version_number": "2.3.2",
+    "file": "https://cdn.modrinth.com/data/B8jaH3P1/versions/jiXRXiSt/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+    "filename": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+    "sha1": "05806ff152fab56f7c1b4b215d772ea73611283d",
+    "sha512": "c0e82a3d0a3ab2f2fac5fb0bdd7c7c228f084feaa816540d3d9524f341c8b108c3bb1afecadae2e8118e6c93f0e73280c62da1af4349aca87b6aa337e5e22ae4",
+    "size": 1784829,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "mekanism",
+    "title": "mekanism",
+    "project_id": "Ce6I4WUE",
+    "version_id": "FySlQ9qE",
+    "version_number": "10.7.20.86",
+    "file": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/FySlQ9qE/Mekanism-1.21.1-10.7.20.86.jar",
+    "filename": "Mekanism-1.21.1-10.7.20.86.jar",
+    "sha1": "31b576663b23fd42173eae2bb1a934d928d8adac",
+    "sha512": "713b88099d6bf6cf2c0c6d49a13583b0cb4519b43ccb2d7df448e14029ea3e1e06731402e3e3cc7b383c8566fbee8b4bfaae2b8cb0c59c458f414f191a8cb143",
+    "size": 12206554,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "bcOsQHnC",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nvQzSEkH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "R2OftAxM",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "gu7yAYhd",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "EiEOyeoL",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "fRiHVvU7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Xg35A4rS",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "XxWD5pD3",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "6AQIaxuO",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "NTi7d3Xc",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "qXkLFB0L",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "mekanism-generators",
+    "title": "mekanism-generators",
+    "project_id": "OFVYKsAk",
+    "version_id": "iOQs2QhH",
+    "version_number": "10.7.20.86",
+    "file": "https://cdn.modrinth.com/data/OFVYKsAk/versions/iOQs2QhH/MekanismGenerators-1.21.1-10.7.20.86.jar",
+    "filename": "MekanismGenerators-1.21.1-10.7.20.86.jar",
+    "sha1": "9ebbbbee7cba304cb50ab6f249ad173fc3ba8921",
+    "sha512": "884ca0754f680c665a1920860d47867df07724634a11fc96b79ac0344e1977a5e2b330821f9bacd3322006c588e27d3b73567d2121ce207425da000cff619d84",
+    "size": 1151100,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": "FySlQ9qE",
+        "project_id": "Ce6I4WUE",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "mekanism-tools",
+    "title": "mekanism-tools",
+    "project_id": "tqQpq1lt",
+    "version_id": "ew3G6fMv",
+    "version_number": "10.7.20.86",
+    "file": "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar",
+    "filename": "MekanismTools-1.21.1-10.7.20.86.jar",
+    "sha1": "5e82df9f80d51e5513be5eb8738fbc58bf309e4b",
+    "sha512": "9305b9be7bebbe2305484e4b11d3c6f559becccb4e2ff32f1bff0a9f6386c9d102e518f13d81ab533c39ef41b93baa7210d4c0a5566133e6b47c8b28d77bdcc1",
+    "size": 567399,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": "FySlQ9qE",
+        "project_id": "Ce6I4WUE",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "7tEfOcA7",
+    "title": "7tEfOcA7",
+    "project_id": "7tEfOcA7",
+    "version_id": "SRjy4ICI",
+    "version_number": "0.7.6",
+    "file": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+    "filename": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+    "sha1": "1253984011719f6b2f34836b68c0fd0bfbba96dd",
+    "sha512": "66c19ab4325f1e1291ec9e1c8b3c8b66c6f8deac45084eba4d2b8a4b9d1e22e4365da68963e489cf66a6fc9a8c8858b2eb09ef0ab8c18bd9ccd5d507dbd10396",
+    "size": 347841,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "midnightcontrols",
+    "title": "midnightcontrols",
+    "project_id": "bXX9h73M",
+    "version_id": "oz41N6Dp",
+    "version_number": "1.10.0.1-neoforge",
+    "file": "https://cdn.modrinth.com/data/bXX9h73M/versions/oz41N6Dp/midnightcontrols-neoforge-1.10.0.1.jar",
+    "filename": "midnightcontrols-neoforge-1.10.0.1.jar",
+    "sha1": "21c3ca3da1ad6d093bb8d04b7da5c61ddf797e01",
+    "sha512": "01b0298950c02b860a9bcf2debe96a755d7ad221327513db330679e51bd333bec13f33dd5a869c7c5c663520dc7aed2e519236159aed081e14b74c06f829d968",
+    "size": 695855,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "modernfix",
+    "title": "modernfix",
+    "project_id": "nmDcB62a",
+    "version_id": "bxqTIGhS",
+    "version_number": "5.28.0+mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+    "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+    "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+    "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+    "size": 643128,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "692GClaE",
+    "title": "692GClaE",
+    "project_id": "692GClaE",
+    "version_id": "bWLZARYY",
+    "version_number": "1.21.1-1.124.0",
+    "file": "https://cdn.modrinth.com/data/692GClaE/versions/bWLZARYY/modonomicon-1.21.1-neoforge-1.124.0.jar",
+    "filename": "modonomicon-1.21.1-neoforge-1.124.0.jar",
+    "sha1": "be8099abc5e0c30c099304f73cd23ac2e66cfee8",
+    "sha512": "28b44f782633ab43f78d70729065b7c41baf82f18937a5c822de9e8e94810627115a85c21656ca687632ee7361f6252b1a157617469f8a14fe094cd4c40fa9ba",
+    "size": 2442247,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "moonlight",
+    "title": "moonlight",
+    "project_id": "twkfQtEc",
+    "version_id": "RPo9xKin",
+    "version_number": "1.21.1-3.9.6",
+    "file": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+    "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
+    "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+    "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
+    "size": 2394413,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "mouse-tweaks",
+    "title": "mouse-tweaks",
+    "project_id": "aC3cM3Vq",
+    "version_id": "9I21YYxf",
+    "version_number": "1.21-2.26.1-neoforge",
+    "file": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+    "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+    "size": 73938,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "mowzies-mobs",
+    "title": "mowzies-mobs",
+    "project_id": "BFbX9xcm",
+    "version_id": "xgAXTl17",
+    "version_number": "1.8.2",
+    "file": "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar",
+    "filename": "mowziesmobs-1.21.1-1.8.2.jar",
+    "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c",
+    "sha512": "ab10d2f759df613d5094bac26c5a8bbe144786699018f7e4ae027fc4a86632aa7f96206f2c8be9970338eadef42539614a19b41d0d70b6216c3ed1c4c4421f0a",
+    "size": 36042925,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "8BmcQJ2H",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "mystical-agradditions",
+    "title": "mystical-agradditions",
+    "project_id": "pl0jGXIx",
+    "version_id": "T2RK9Rzl",
+    "version_number": "8.0.16",
+    "file": "https://cdn.modrinth.com/data/pl0jGXIx/versions/T2RK9Rzl/MysticalAgradditions-1.21.1-8.0.16.jar",
+    "filename": "MysticalAgradditions-1.21.1-8.0.16.jar",
+    "sha1": "76793f7d086c45fe8860fa85fefa9561e941d4d0",
+    "sha512": "115ae2795f7f21a1f28e0fbd905a4f3ec21382810a2e17e1ab36cb61ed0df4f598ce57bbefb3e3e97c475742b2dc3a66aeb1afb303b4c366f20bf82c89ec995b",
+    "size": 318984,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Rw1NrDzF",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "C95ReXie",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "mystical-agriculture",
+    "title": "mystical-agriculture",
+    "project_id": "C95ReXie",
+    "version_id": "5ujEK1jL",
+    "version_number": "8.0.30",
+    "file": "https://cdn.modrinth.com/data/C95ReXie/versions/5ujEK1jL/MysticalAgriculture-1.21.1-8.0.30.jar",
+    "filename": "MysticalAgriculture-1.21.1-8.0.30.jar",
+    "sha1": "2fcfea73ce5a2714eb0fe0ddf1ec0a318cbe4e11",
+    "sha512": "eb5e8c16c5367b709ca2d4465e70242b928b821b69a948f2337e281b626e6624711a73b62491549fd0cdfe823fc4bf0daf21f6eae4b71be4139b8b7bef29ad98",
+    "size": 2328395,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Rw1NrDzF",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "not-enough-animations",
+    "title": "not-enough-animations",
+    "project_id": "MPCX6s5C",
+    "version_id": "wu7rqD9A",
+    "version_number": "1.12.8",
+    "file": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+    "filename": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+    "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+    "sha512": "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d",
+    "size": 1870785,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "nullscape",
+    "title": "nullscape",
+    "project_id": "LPjGiSO4",
+    "version_id": "3fv8O3xX",
+    "version_number": "1.2.14",
+    "file": "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar",
+    "filename": "Nullscape_1.21.x_v1.2.14.jar",
+    "sha1": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd",
+    "sha512": "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44",
+    "size": 355748,
+    "environment": "server_only",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "occultism",
+    "title": "occultism",
+    "project_id": "sbJh4AZw",
+    "version_id": "fIdAPPpW",
+    "version_number": "1.21.1-neoforge-1.228.0",
+    "file": "https://cdn.modrinth.com/data/sbJh4AZw/versions/fIdAPPpW/occultism-1.21.1-neoforge-1.228.0.jar",
+    "filename": "occultism-1.21.1-neoforge-1.228.0.jar",
+    "sha1": "fc022b11a2f023b5f217470e0707bf0ef76e8440",
+    "sha512": "6ac69af2ba5d2cb4699d0127eeb10199aa7479c3c2ecc30057c0d0ff10a44f40c4a82faac6606a4423aa6d67ed1960b15d13ad04d7a83053215239b53b91fc48",
+    "size": 6963111,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "692GClaE",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "uOVMgoil",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "PuyPazRT",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "8BmcQJ2H",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "fRiHVvU7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "oceans-delight",
+    "title": "oceans-delight",
+    "project_id": "DGiq4ZSW",
+    "version_id": "ja5Qg1xw",
+    "version_number": "1.0.4",
+    "file": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/ja5Qg1xw/oceansdelight-neoforge-1.0.4-1.21.1.jar",
+    "filename": "oceansdelight-neoforge-1.0.4-1.21.1.jar",
+    "sha1": "2246edd8fc1bbf60422f5099854c1de0b2a439c9",
+    "sha512": "8079160938175f9d0c1b8f10587c40e3c6b54210511109331f0bb37a845aa90522f60c4e668688e8a0b4023e0464b80d44f50a6af39572fe519d48c9581a9f15",
+    "size": 117108,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "open-parties-and-claims",
+    "title": "open-parties-and-claims",
+    "project_id": "gF3BGWvG",
+    "version_id": "ZekDWLzZ",
+    "version_number": "neoforge-1.21.1-0.34.1",
+    "file": "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+    "filename": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+    "sha1": "2173577940e069adf64fec02748a991a63bc0f98",
+    "sha512": "cb43838600b6dd2532ae6ca989aa78e698ba838103e39f38dd9a26b805b52a30c15b13c60206861c3b335bdc35edd37ea7d2d7fe98dc829e277534883abe126f",
+    "size": 2051671,
+    "environment": "server_only_client_optional",
+    "game_versions": [
+      "1.21.1",
+      "1.21"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "nU0bVIaL",
+    "title": "nU0bVIaL",
+    "project_id": "nU0bVIaL",
+    "version_id": "BIogJv2D",
+    "version_number": "1.21.1-93-neoforge",
+    "file": "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar",
+    "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+    "sha512": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f",
+    "size": 646777,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "tCkE8p2N",
+    "title": "tCkE8p2N",
+    "project_id": "tCkE8p2N",
+    "version_id": "B5zbSVlT",
+    "version_number": "1.21.1-9.9.4",
+    "file": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar",
+    "filename": "Placebo-1.21.1-9.9.4.jar",
+    "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13",
+    "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648",
+    "size": 326063,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "playeranimator",
+    "title": "playeranimator",
+    "project_id": "gedNE4y2",
+    "version_id": "HJZB6bmA",
+    "version_number": "2.0.4+1.21.1-forge",
+    "file": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+    "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+    "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+    "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+    "size": 203149,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "aRnIEV0F",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "polymorph",
+    "title": "polymorph",
+    "project_id": "tagwiZkJ",
+    "version_id": "9yWvrF5o",
+    "version_number": "1.2.0+1.21.1",
+    "file": "https://cdn.modrinth.com/data/tagwiZkJ/versions/9yWvrF5o/polymorph-neoforge-1.2.0%2B1.21.1.jar",
+    "filename": "polymorph-neoforge-1.2.0+1.21.1.jar",
+    "sha1": "fa6c5fa8a21229c85d564b47c73df7160b3bd4df",
+    "sha512": "dce77fffebae80532fec39d35c9c8b5817ba756bb03569022cc0854a8a6cf1868690f91451b587bd60d813e8403b5de91adbc324796bc423ef28deecfb13c775",
+    "size": 172671,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "powah",
+    "title": "powah",
+    "project_id": "KZO4S4DO",
+    "version_id": "1prWLuga",
+    "version_number": "6.2.10-neoforge",
+    "file": "https://cdn.modrinth.com/data/KZO4S4DO/versions/1prWLuga/Powah-6.2.10.jar",
+    "filename": "Powah-6.2.10.jar",
+    "sha1": "f134ab3e0ace3793abf93129e318eb817898a4e1",
+    "sha512": "41d616d3d944faaee2cde4d15b3fc35cdd154690169f43d8436e6432df50db90355ca5fef78bd0f7864d97d9a14039280c8fb78d8c3e1d407618c7ccff47d97f",
+    "size": 2737991,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "9s6osm5g",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "Ck4E7v7R",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "aaRl8GiW",
+    "title": "aaRl8GiW",
+    "project_id": "aaRl8GiW",
+    "version_id": "EE1FHDyD",
+    "version_number": "21.1.11",
+    "file": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
+    "filename": "prickle-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+    "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5",
+    "size": 84812,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "puzzles-lib",
+    "title": "puzzles-lib",
+    "project_id": "QAGBst4M",
+    "version_id": "kmN5PWk9",
+    "version_number": "21.1.66",
+    "file": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+    "filename": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+    "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
+    "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484",
+    "size": 1451120,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "quark",
+    "title": "quark",
+    "project_id": "qnQsVE2z",
+    "version_id": "EAcIW3dC",
+    "version_number": "4.1-490",
+    "file": "https://cdn.modrinth.com/data/qnQsVE2z/versions/EAcIW3dC/Quark-4.1-490.jar",
+    "filename": "Quark-4.1-490.jar",
+    "sha1": "5c8accd6aac0a80ba65ce5ab63324baaa7c1e5a0",
+    "sha512": "21ca6eb4a94ec62bb58e4d67d685e9c50564692159744c8a69f52650691c75b0f0b7040a39383f7299cae3c180e02097cd6db68a6957ab9b21a46549235438a2",
+    "size": 13843829,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "MVARlG2f",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "refined-storage",
+    "title": "refined-storage",
+    "project_id": "KDvYkUg3",
+    "version_id": "lHHiI26k",
+    "version_number": "2.0.9",
+    "file": "https://cdn.modrinth.com/data/KDvYkUg3/versions/lHHiI26k/refinedstorage-neoforge-2.0.9.jar",
+    "filename": "refinedstorage-neoforge-2.0.9.jar",
+    "sha1": "59d8e734ccb6eaab4cdf04093c55872af7a3e23a",
+    "sha512": "b98a938b8af859f1952bfb35fb6db712835a7dead88fa15258ac0f4f06b26b08ebfa49fd9a35b2c81f7a745b3cd4370ced98c242d0fe7473ba019d92da8f6c57",
+    "size": 4360871,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "regions-unexplored",
+    "title": "regions-unexplored",
+    "project_id": "Tkikq67H",
+    "version_id": "M9SMxdTX",
+    "version_number": "0.6.3-neoforge-21.1",
+    "file": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
+    "filename": "regions-unexplored-0.6.3-neoforge-21.1.jar",
+    "sha1": "adf717dbb032ccaf7d100c0ba71bdea0fb21755a",
+    "sha512": "744b7c37cfc7613c0c5f8507a309f61adcb117ab4ac1c572ea7b167fa7bc64d6ab0096ef7a1f0be7d33c0614cf01f76b88f25cf35936040938930c82c8f42501",
+    "size": 6641783,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "XaDC71GB",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "G1hIVOrD",
+    "title": "G1hIVOrD",
+    "project_id": "G1hIVOrD",
+    "version_id": "x99nCLTm",
+    "version_number": "3.0.12",
+    "file": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
+    "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+    "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+    "size": 484332,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "rftools-base",
+    "title": "rftools-base",
+    "project_id": "hIO8IsD8",
+    "version_id": "P5CTfcSd",
+    "version_number": "1.21-6.0.14",
+    "file": "https://cdn.modrinth.com/data/hIO8IsD8/versions/P5CTfcSd/rftoolsbase-1.21-6.0.14.jar",
+    "filename": "rftoolsbase-1.21-6.0.14.jar",
+    "sha1": "a8556f4e40e7bf7ef5aa0c704a7d8067a4596dde",
+    "sha512": "abc150d1cd8c7f43fd92044b785acc2f0103d635f0685c4a261dd3cce25096c847123cbc5da1c391451d1eddd5dfc923532b76aa86d735bfaa6d057093191431",
+    "size": 467188,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "1Zu0uTEE",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "rhino",
+    "title": "rhino",
+    "project_id": "sk9knFPE",
+    "version_id": "SqkDvOLG",
+    "version_number": "2101.2.8-build.91+Rhino-1.21",
+    "file": "https://cdn.modrinth.com/data/sk9knFPE/versions/SqkDvOLG/rhino-2101.2.8-build.91.jar",
+    "filename": "rhino-2101.2.8-build.91.jar",
+    "sha1": "56eab1d464ed0811c64040c64bd047df5cbc3aad",
+    "sha512": "e3d92f663bc07872a83b0a6474b30a75230e9f92a2844fd98da1842ec9a79712bcb7d8e76574cc11ae3aeceb47f2933c60ddd6cf41f3ad7027bd573623730945",
+    "size": 980936,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "sYxN4jC2",
+    "title": "sYxN4jC2",
+    "project_id": "sYxN4jC2",
+    "version_id": "oEmxlnLp",
+    "version_number": "2.0.4.1",
+    "file": "https://cdn.modrinth.com/data/sYxN4jC2/versions/oEmxlnLp/rpgtimeline-neoforge-1.21-2.0.4.1.jar",
+    "filename": "rpgtimeline-neoforge-1.21-2.0.4.1.jar",
+    "sha1": "9843374a44477cb7afcf97cbcd56d049c0a7d39b",
+    "sha512": "4955df8621fc6a5d76b5481661db68fdf3c15edc7ddc81d7601e163042d13c28f502f317914a797092685e415c090ad329333c685d8b0c4b736c5d0e3f984c9e",
+    "size": 415049,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "T9PomCSv",
+    "title": "T9PomCSv",
+    "project_id": "T9PomCSv",
+    "version_id": "vmXpTRHT",
+    "version_number": "2.0.7+mc1.21.1",
+    "file": "https://cdn.modrinth.com/data/T9PomCSv/versions/vmXpTRHT/sable-neoforge-1.21.1-2.0.7.jar",
+    "filename": "sable-neoforge-1.21.1-2.0.7.jar",
+    "sha1": "862dac46490b223a6fa1b3034a4689161a02a44c",
+    "sha512": "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f040affa5491b8d4e5165d3c307474256607fe10545eb7ee130dd31f3eb",
+    "size": 13035732,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "qy8EtCnG",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "LNytGWDc",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "3KUWeVhG",
+        "file_name": null,
+        "dependency_type": "embedded"
+      }
+    ]
+  },
+  {
+    "slug": "fuuu3xnx",
+    "title": "fuuu3xnx",
+    "project_id": "fuuu3xnx",
+    "version_id": "iEE85X0w",
+    "version_number": "1.0.2",
+    "file": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+    "filename": "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+    "sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
+    "size": 77326,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "signpost",
+    "title": "signpost",
+    "project_id": "twy9eWkt",
+    "version_id": "C227pNIJ",
+    "version_number": "2.04.1",
+    "file": "https://cdn.modrinth.com/data/twy9eWkt/versions/C227pNIJ/signpost-neoforge-1.21.1-2.04.1.jar",
+    "filename": "signpost-neoforge-1.21.1-2.04.1.jar",
+    "sha1": "ba1d9a404f4571fb7af42e0cc341c38a0306de37",
+    "sha512": "df625b7c9d33800e15402751b5802125fccc0bbf235cdc27afc337b27ba6471873d59d4a162123e8f6ef335a503251c5dfed62bd402c8385a5f538b35c8c4578",
+    "size": 1289433,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "QDNS5oAT",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "LOpKHB2A",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "PuyPazRT",
+    "title": "PuyPazRT",
+    "project_id": "PuyPazRT",
+    "version_id": "O5EpeqI3",
+    "version_number": "1.16.11",
+    "file": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+    "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
+    "sha1": "0310135a01eeceefbc7f1ab017498a65f3ad6836",
+    "sha512": "bfc76f6fd8c388d01b80601ad1b826f6b3f5ec5ea915e5725af129561e6bc4a10890975e6f6d2a0348d842c13042dcf1a9d0a1574fba76bce60119bee76e2dc2",
+    "size": 391053,
+    "environment": "server_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "sophisticated-backpacks",
+    "title": "sophisticated-backpacks",
+    "project_id": "TyCTlI4b",
+    "version_id": "vhkbiwCN",
+    "version_number": "1.21.1-3.26.27.2292",
+    "file": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "filename": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+    "sha512": "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc",
+    "size": 1377347,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "vRYk0bv7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "DMu0oBKf",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "b1fMg6sH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "BAscRYKm",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nmoqTijg",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "WRaRZdTd",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "sophisticated-core",
+    "title": "sophisticated-core",
+    "project_id": "nmoqTijg",
+    "version_id": "1LO8b7wj",
+    "version_number": "1.21.1-1.5.52.2544",
+    "file": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+    "filename": "sophisticatedcore-1.21.1-1.5.52.2544.jar",
+    "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
+    "sha512": "e300d8686fec214bfdcb2e547f8a89c7bed7036c2ee45e7352294a16546a2b5f054c6212d5c52350ba1694b4114270495eaf4787dcb0a4595fc92a114b00f7e9",
+    "size": 1888177,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "sophisticated-storage",
+    "title": "sophisticated-storage",
+    "project_id": "hMlaZH8f",
+    "version_id": "UqI8RVOa",
+    "version_number": "1.21.1-1.6.31.2284",
+    "file": "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+    "filename": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
+    "sha1": "84885e396d36b8629de5138baec2d1eb7dd3d3a7",
+    "sha512": "f74d856c6623545c18316eae1bf13666639b1664cf9d2ec956e8698e2eaf4fd3c5168e76b348bd40611e576d5fe890ee25821829057505096748bc8838d48984",
+    "size": 2120828,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vRYk0bv7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "qnQsVE2z",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "DMu0oBKf",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nmoqTijg",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "b1fMg6sH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "WRaRZdTd",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "BAscRYKm",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "spark",
+    "title": "spark",
+    "project_id": "l6YH9Als",
+    "version_id": "v5qtqRQi",
+    "version_number": "1.10.124-neoforge",
+    "file": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
+    "filename": "spark-1.10.124-neoforge.jar",
+    "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6",
+    "sha512": "f86ce34f2759c69df82578c397ff55b666c84626229a98f598458b960c21b38c95d6bfef4772af7f963c4f4868e5e2d9aef6b99c1d51bab55bf45e0e6e6b5ed4",
+    "size": 3642581,
+    "environment": "client_or_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "supplementaries",
+    "title": "supplementaries",
+    "project_id": "fFEIiSDQ",
+    "version_id": "MpRgZvM7",
+    "version_number": "1.21.1-4.1.8",
+    "file": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
+    "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+    "sha1": "3b52d6c563c7a46ba9abb047a12153cf809e848e",
+    "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
+    "size": 13948218,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "twkfQtEc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "towns-and-towers",
+    "title": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version_id": "DZxwgj6V",
+    "version_number": "1.13.11",
+    "file": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+    "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+    "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+    "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+    "size": 3553006,
+    "environment": "server_only_client_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "cl223EMc",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "tectonic",
+    "title": "tectonic",
+    "project_id": "lWDHr9jE",
+    "version_id": "n4iyW7aB",
+    "version_number": "3.0.28-neoforge-21.1",
+    "file": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar",
+    "filename": "tectonic-3.0.28-neoforge-21.1.jar",
+    "sha1": "db15156eec4320c2997c4dd4948119472de01224",
+    "sha512": "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81",
+    "size": 451757,
+    "environment": "server_only_client_optional",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "XaDC71GB",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "kkmrDlKT",
+    "title": "kkmrDlKT",
+    "project_id": "kkmrDlKT",
+    "version_id": "6e8GCrLb",
+    "version_number": "4.1.0.8",
+    "file": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "filename": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "sha1": "744394d979b422be560babf9df7a6800ede9ac5b",
+    "sha512": "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50",
+    "size": 120365,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "terralith",
+    "title": "terralith",
+    "project_id": "8oi3bsk5",
+    "version_id": "IY93YaEe",
+    "version_number": "2.6.2",
+    "file": "https://cdn.modrinth.com/data/8oi3bsk5/versions/IY93YaEe/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+    "filename": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+    "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
+    "sha512": "35298f1682567f63dc16658b04cee5498b30819f1c05f9712b4480d7f5eb17059db3b13ab14f81a05fe257149d11ced2cce2030d3727c1747edd8657c53e2a85",
+    "size": 2814865,
+    "environment": "server_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "XaDC71GB",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "1Ro7m06l",
+    "title": "1Ro7m06l",
+    "project_id": "1Ro7m06l",
+    "version_id": "fsFYHbBa",
+    "version_number": "1.21-4.0.57",
+    "file": "https://cdn.modrinth.com/data/1Ro7m06l/versions/fsFYHbBa/titanium-1.21-4.0.57.jar",
+    "filename": "titanium-1.21-4.0.57.jar",
+    "sha1": "995f2fbd37ca63161a44f1683fa389675417e09a",
+    "sha512": "45f70415737aa9da9c7d5c5975c020c041a549f3112fb7c454772ceaf9de738981ca242438734164fde92ed45104b77f71c2a93cb9c838932d1f2f3e486943c2",
+    "size": 613262,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "trashslot",
+    "title": "trashslot",
+    "project_id": "vRYk0bv7",
+    "version_id": "HY8Ybozd",
+    "version_number": "21.1.11+neoforge-1.21.1",
+    "file": "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar",
+    "filename": "trashslot-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a",
+    "sha512": "4d3b7e5a103829d4cc5adafa18e05071f59ed1eb16ef198890b615e000aaa2d8447f9651a60c981886cbeb137c96abace32e235527f9d818b06ff7ae473d9cd2",
+    "size": 77535,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "MBAkmtvl",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "HsdNFinx",
+    "title": "HsdNFinx",
+    "project_id": "HsdNFinx",
+    "version_id": "cttRekq9",
+    "version_number": "1.1.4",
+    "file": "https://cdn.modrinth.com/data/HsdNFinx/versions/cttRekq9/valhelsia_core-neoforge-1.21.1-1.1.4.jar",
+    "filename": "valhelsia_core-neoforge-1.21.1-1.1.4.jar",
+    "sha1": "018cfbf150953b9f23923e6d6c760f102583b28f",
+    "sha512": "787de5659b46ddb188e2960582cb236255e8e4c2dc6d3bfdd033ab1c00bbf61351a38a4f8a9d47035e03f662c982a952c676e6474e6ad9d3dc5815a3c0df2d95",
+    "size": 181220,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "villager-overhaul",
+    "title": "villager-overhaul",
+    "project_id": "cMhN11T6",
+    "version_id": "Z9nioxrI",
+    "version_number": "3.10.17.16",
+    "file": "https://cdn.modrinth.com/data/cMhN11T6/versions/Z9nioxrI/villageroverhaul-neoforge-1.21.1-3.10.17.16.jar",
+    "filename": "villageroverhaul-neoforge-1.21.1-3.10.17.16.jar",
+    "sha1": "babb93b1496d70533d816b8db5fcaeb4c7dd1a7d",
+    "sha512": "982c04491ad9b716c61916238ce292d8ba9336fca1e9d2c7a0c462fcaa210a08f2b7cc480a01b568dce7dd5a318e8d7196edeb4f69c9959183bd0adc3fa7b94d",
+    "size": 1860606,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "gJiy6dk4",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "sYxN4jC2",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "8hDz9Joi",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "simple-voice-chat",
+    "title": "simple-voice-chat",
+    "project_id": "9eGKb6K1",
+    "version_id": "1xbK8gcD",
+    "version_number": "neoforge-1.21.1-2.6.28",
+    "file": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar",
+    "filename": "voicechat-neoforge-1.21.1-2.6.28.jar",
+    "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be",
+    "sha512": "65d9f51d263928a670d8dda07b0240d4463a57bb40acc9758921f7adbaa3b32c2963d9dd6fabbee13307a887bdba691f0b52761395f31d664fc5680fedc3ef2f",
+    "size": 4936883,
+    "environment": "client_or_server_prefers_both",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "9s6osm5g",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "9eGKb6K1",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "wavey-capes",
+    "title": "wavey-capes",
+    "project_id": "kYuIpRLv",
+    "version_id": "btVVAcnY",
+    "version_number": "1.11.4",
+    "file": "https://cdn.modrinth.com/data/kYuIpRLv/versions/btVVAcnY/waveycapes-neoforge-1.11.4-mc1.21.1.jar",
+    "filename": "waveycapes-neoforge-1.11.4-mc1.21.1.jar",
+    "sha1": "0daa3cd7712f3d179481877c26f29324e6079a24",
+    "sha512": "efd16efc6102ed47f5f603a0d901adf1f955b693f6a47275a15d1931ca4fc0e693b633f942cf1d2e8b3520c27e4a551b5279054f35d235dfd325f44f8a9088c8",
+    "size": 1773837,
+    "environment": "client_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "waystones",
+    "title": "waystones",
+    "project_id": "LOpKHB2A",
+    "version_id": "EpHwPiaA",
+    "version_number": "21.1.48+neoforge-1.21.1",
+    "file": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
+    "filename": "waystones-neoforge-1.21.1-21.1.48.jar",
+    "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+    "sha512": "470a7141d90b55fe0cb615ecec2f8d39b503cbd8a9203f6f9e906dca3ffdc1fbf98a0662440658af012829a4dcf36f0b412c102e3bddcd61366a2ed8efcd78f0",
+    "size": 1254655,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "MBAkmtvl",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "xaeros-minimap",
+    "title": "xaeros-minimap",
+    "project_id": "1bokaNcj",
+    "version_id": "irjR7dHk",
+    "version_number": "neoforge-1.21.1-26.6.0",
+    "file": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+    "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+    "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+    "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
+    "size": 2186351,
+    "environment": "client_only_server_optional",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "gF3BGWvG",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "xaeros-world-map",
+    "title": "xaeros-world-map",
+    "project_id": "NcUtCpym",
+    "version_id": "SnQ4SoDe",
+    "version_number": "neoforge-1.21.1-1.47.0",
+    "file": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+    "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
+    "size": 1427078,
+    "environment": "client_only_server_optional",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "gF3BGWvG",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  {
+    "slug": "xnet",
+    "title": "xnet",
+    "project_id": "iu1jkWqa",
+    "version_id": "tTXs7Mnf",
+    "version_number": "1.21-7.0.10",
+    "file": "https://cdn.modrinth.com/data/iu1jkWqa/versions/tTXs7Mnf/xnet-1.21-7.0.10.jar",
+    "filename": "xnet-1.21-7.0.10.jar",
+    "sha1": "87550fb8dca4530713e67dd751ee71f0732c4b7d",
+    "sha512": "5e24b7d544ed31211f5a808dada3befcb87e24fc7400c975f748edf9a606c4657c2dc9f572e4920a5032613de8d7b0dbd76fe219fcb8884ca73725858058ff75",
+    "size": 636069,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": [
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "hIO8IsD8",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "1Zu0uTEE",
+        "file_name": null,
+        "dependency_type": "required"
+      }
+    ]
+  },
+  {
+    "slug": "yungs-api",
+    "title": "yungs-api",
+    "project_id": "Ua7DFN59",
+    "version_id": "2prKITKh",
+    "version_number": "1.21.1-NeoForge-5.1.9",
+    "file": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+    "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
+    "size": 413763,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "MVARlG2f",
+    "title": "MVARlG2f",
+    "project_id": "MVARlG2f",
+    "version_id": "K1ud4eOu",
+    "version_number": "1.1-41",
+    "file": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+    "filename": "Zeta-1.1-41.jar",
+    "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212",
+    "sha512": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b",
+    "size": 763764,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  }
+]

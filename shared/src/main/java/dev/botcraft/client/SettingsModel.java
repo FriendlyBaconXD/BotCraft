@@ -26,6 +26,8 @@ public final class SettingsModel {
     public final String[] names = new String[10];
     public final String[] colors = new String[10];
     public final String[] skins = new String[10];
+    /** Per-bot working mode: "independent" or "assist" (work with the player). */
+    public final String[] modes = new String[10];
 
     public SettingsModel() {
         BotConfig c = BotCraft.config;
@@ -44,6 +46,7 @@ public final class SettingsModel {
             names[i] = c.nameForIndex(i);
             colors[i] = c.colorNameForIndex(i);
             skins[i] = c.skinForIndex(i);
+            modes[i] = c.modeForIndex(i);
         }
     }
 
@@ -75,6 +78,12 @@ public final class SettingsModel {
                 c.botSkins.set(i, skins[i] == null ? "" : skins[i]);
             } else {
                 c.botSkins.add(skins[i] == null ? "" : skins[i]);
+            }
+            String mode = BotConfig.normaliseMode(modes[i]);
+            if (i < c.botModes.size()) {
+                c.botModes.set(i, mode);
+            } else {
+                c.botModes.add(mode);
             }
         }
         c.clamp();

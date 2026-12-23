@@ -3,6 +3,7 @@ package dev.botcraft.modcompat;
 import dev.botcraft.bot.BotBrain;
 import dev.botcraft.world.Blueprint;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
@@ -26,5 +27,17 @@ public interface ModAdapter {
     @Nullable
     default dev.botcraft.ai.task.Task periodicTask(BotBrain brain) {
         return null;
+    }
+
+    /** Called before vanilla processes a bot death. */
+    default void onBotDeath(ServerPlayer player) {
+    }
+
+    /** Called after BotCraft has created the replacement player for a respawn. */
+    default void onBotRespawn(ServerPlayer player) {
+    }
+
+    /** Clears adapter state when a server lifecycle ends or begins. */
+    default void reset() {
     }
 }

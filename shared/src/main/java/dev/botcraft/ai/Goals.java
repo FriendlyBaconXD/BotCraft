@@ -4,6 +4,7 @@ import dev.botcraft.BotCraft;
 import dev.botcraft.ai.task.*;
 import dev.botcraft.bot.BotBrain;
 import dev.botcraft.bot.BotManager;
+import dev.botcraft.config.BotConfig;
 import dev.botcraft.modcompat.CreateAdapter;
 import dev.botcraft.modcompat.ModAdapters;
 import dev.botcraft.platform.Platform;
@@ -81,6 +82,11 @@ public final class Goals {
             return basics;
         }
 
+        // "work with you" mode: stay with the nearest player and help them
+        if (isAssist(brain)) {
+            return assistWork(brain);
+        }
+
         Task objective = stageObjective(brain);
         if (objective != null) {
             return objective;
@@ -89,10 +95,99 @@ public final class Goals {
         return roleWork(brain);
     }
 
+    // ---------- assist mode ("work with you") ----------
+
+    public static boolean isAssist(BotBrain brain) {
+        return BotCraft.config != null && BotConfig.MODE_ASSIST.equals(BotCraft.config.modeForName(brain.name()));
+    }
+
+    /**
+     * Works alongside the nearest real player: defends them, picks up their
+     * drops, helps mine whatever block they are aiming at and stays close.
+     * Falls back to normal team work when no player is around.
+     */
+    static Task assistWork(BotBrain brain) {
+        ServerPlayer player = brain.player();
+        ServerPlayer friend = nearestHumanPlayer(player, 64);
+        if (friend == null) {
+            return roleWork(brain); // nobody to assist: keep helping the team
+        }
+
+        if (BotCraft.config.allowCombat) {
+            Entity hostile = CombatTask.nearestHostile(friend, 10);
+            if (hostile != null) {
+                Entity target = hostile;
+                return new CombatTask(() -> target, false);
+            }
+        }
+
+        if (CollectTask.nearestItem(player, 10) != null) {
+            return new CollectTask(10);
+        }
+
+        BlockPos aimed = aimedBlock(friend, 5.0);
+        if (aimed != null && player.level().hasChunkAt(aimed)
+                && !player.level().getBlockState(aimed).isAir()
+                && player.getEyePosition().distanceToSqr(Vec3.atCenterOf(aimed)) < 100) {
+            return new MineTask(aimed);
+        }
+
+        if (player.distanceToSqr(friend) > 9) {
+            ServerPlayer follow = friend;
+            brain.setStatus("working with " + follow.getScoreboardName());
+            return new NavTask(() -> follow, 3.0, 120);
+        }
+
+        if (InventoryUtil.freeSlots(player) <= 2) {
+            Task deposit = depositTask(brain);
+            if (deposit != null) {
+                return deposit;
+            }
+        }
+        return new IdleTask(10);
+    }
+
+    /** Nearest online player who is not one of our bots (same dimension). */
+    static ServerPlayer nearestHumanPlayer(ServerPlayer bot, double range) {
+        if (!(bot.level() instanceof ServerLevel level)) {
+            return null;
+        }
+        ServerPlayer best = null;
+        double bestDist = range * range;
+        for (ServerPlayer other : level.players()) {
+            if (other == bot || other.isSpectator() || other.isDeadOrDying()) {
+                continue;
+            }
+            if (BotManager.botByUuid(other.getUUID()) != null) {
+                continue; // another BotCraft bot, not a human
+            }
+            double d = other.distanceToSqr(bot);
+            if (d < bestDist) {
+                bestDist = d;
+                best = other;
+            }
+        }
+        return best;
+    }
+
+    /** Block a player is looking at within reach, or null. */
+    static BlockPos aimedBlock(ServerPlayer player, double reach) {
+        var hit = player.pick(reach, 1.0f, false);
+        if (hit instanceof net.minecraft.world.phys.BlockHitResult blockHit
+                && blockHit.getType() == net.minecraft.world.phys.HitResult.Type.BLOCK) {
+            return blockHit.getBlockPos();
+        }
+        return null;
+    }
+
     // ---------- manual tasks (from /botcraft task) ----------
 
     public static Task manualTask(BotBrain brain, String name, BlockPos target) {
         ServerPlayer player = brain.player();
+        if (name.startsWith("craft:")) {
+            // /botcraft tell <bots> craft "<item id>" — generic recipe crafting incl. modded items
+            return new CraftTask(name.substring("craft:".length()), 1);
+        }
         return switch (name.toLowerCase(Locale.ROOT)) {
             case "idle" -> new IdleTask(30);
             case "gather", "wood" -> ensurePlanks(brain, 16);
@@ -111,6 +206,10 @@ public final class Goals {
             case "goto" -> target != null ? new NavTask(target, Navigator.Options.DIG, 1.2, 300) : new IdleTask(5);
             case "combat", "fight" -> CombatTask.huntNearest(24);
             case "eat" -> new EatTask();
+            case "colony", "minecolonies" -> {
+                dev.botcraft.modcompat.MineColoniesAdapter mc = ModAdapters.mineColonies();
+                yield mc != null ? mc.new SetupColonyTask() : new IdleTask(5);
+            }
             default -> new IdleTask(5);
         };
     }
@@ -625,6 +724,15 @@ public final class Goals {
             if (wither != null) {
                 Entity target = wither;
                 return new CombatTask(() -> target, true);
+            }
+        }
+
+        // MineColonies: establish a colony once the team has settled (lead bot only).
+        if (BotCraft.config.allowMineColonies && stage >= WorldData.STAGE_SETTLE
+                && player.level().dimension() == Level.OVERWORLD && isDesignated(brain, 0)) {
+            dev.botcraft.modcompat.MineColoniesAdapter mc = ModAdapters.mineColonies();
+            if (mc != null && mc.available() && !mc.hasOwnedColony(player)) {
+                return mc.new SetupColonyTask();
             }
         }
 

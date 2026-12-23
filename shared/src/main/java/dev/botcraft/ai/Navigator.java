@@ -46,6 +46,7 @@ public final class Navigator {
     private int jumpPulseTicks;
     private BlockPos lastFailedGoal;
     private int lastFailedTick = -1000;
+    private int lastNoPathLogTick = -1000;
     private final Map<BlockState, Boolean> digCache = new HashMap<>();
 
     public Navigator(BotBrain brain) {
@@ -242,11 +243,13 @@ public final class Navigator {
             double dx = target.getX() - start.getX();
             double dz = target.getZ() - start.getZ();
             double len = Math.sqrt(dx * dx + dz * dz);
-            int ix = (int) Math.round(start.getX() + dx / len * 40);
-            int iz = (int) Math.round(start.getZ() + dz / len * 40);
-            BlockPos snapped = nearestStandable(player.level(), new BlockPos(ix, target.getY(), iz), 8);
-            if (snapped != null) {
-                effectiveTarget = snapped;
+            if (len >= 0.001) {
+                int ix = (int) Math.round(start.getX() + dx / len * 40);
+                int iz = (int) Math.round(start.getZ() + dz / len * 40);
+                BlockPos snapped = nearestStandable(player.level(), new BlockPos(ix, target.getY(), iz), 8);
+                if (snapped != null) {
+                    effectiveTarget = snapped;
+                }
             }
         } else if (!isStandableNode(effectiveTarget)) {
             BlockPos snapped = nearestStandable(player.level(), effectiveTarget, 5);
@@ -257,13 +260,23 @@ public final class Navigator {
 
         List<BlockPos> found = astar(start, effectiveTarget, options);
         if (found == null || found.isEmpty()) {
-            if (lastSearchExhausted) {
-                if (!target.equals(lastFailedGoal)) {
-                    brain.logDebug("navigator: no path " + start + " -> " + target);
-                }
-                lastFailedGoal = target.immutable();
-                lastFailedTick = player.tickCount;
+            // Stranded high up (treetop, pillar, ledge)? Head down to the
+            // ground first instead of dead-ending every future search.
+            BlockPos down = descentTarget(start);
+            if (down != null) {
+                found = astar(start, down, new Options(options.allowDig(), options.allowSwim(), DESCENT_MAX_DROP));
             }
+        }
+        if (found == null || found.isEmpty()) {
+            if (!target.equals(lastFailedGoal) && player.tickCount - lastNoPathLogTick > 100) {
+                lastNoPathLogTick = player.tickCount;
+                brain.logDebug("navigator: no path " + start + " -> " + target);
+            }
+            // Cache every failure (not just exhausted searches): otherwise a
+            // bot with an unreachable goal re-runs A* every tick and starves
+            // the shared budget for every other bot.
+            lastFailedGoal = target.immutable();
+            lastFailedTick = player.tickCount;
             path = null;
             return false;
         }
@@ -273,6 +286,27 @@ public final class Navigator {
         posWindowStart = null;
         stuckReplans = 0;
         return true;
+    }
+
+    /** Max drop allowed while climbing down from a stranded spot (fall damage stays survivable). */
+    private static final int DESCENT_MAX_DROP = 20;
+
+    /**
+     * If the bot is stuck somewhere high (treetop, pillar) with no walkable
+     * path at its level, finds a standable spot further down to aim for.
+     */
+    private BlockPos descentTarget(BlockPos start) {
+        Level level = player.level();
+        if (isStandableNode(start.below())) {
+            return null; // ordinary terrain below; the regular search handles it
+        }
+        for (int drop = 4; drop <= 48; drop += 4) {
+            BlockPos snapped = nearestStandable(level, start.below(drop), 6);
+            if (snapped != null && snapped.getY() < start.getY() - 2) {
+                return snapped;
+            }
+        }
+        return null;
     }
 
     private BlockPos nearestStandable(Level level, BlockPos around, int radius) {
@@ -328,7 +362,13 @@ public final class Navigator {
         gScore.put(start, 0.0);
         open.add(new Node(start, heuristic(start, goalPos)));
         int expansions = 0;
-        int maxExpansions = 3500;
+        int maxExpansions = 5000;
+        // Closest-to-goal node seen so far: if the goal is unreachable we still
+        // hand back a path that gets the bot as close as possible instead of
+        // dead-ending the whole task.
+        BlockPos best = null;
+        double bestH = heuristic(start, goalPos);
+        double startH = bestH;
 
         while (!open.isEmpty()) {
             Node cur = open.poll();
@@ -337,21 +377,19 @@ public final class Navigator {
                 continue;
             }
             if (curPos.equals(goalPos)) {
-                List<BlockPos> path = new ArrayList<>();
-                BlockPos at = curPos;
-                while (at != null) {
-                    path.add(at);
-                    at = cameFrom.get(at);
-                }
-                Collections.reverse(path);
-                return path;
+                return reconstruct(cameFrom, curPos);
+            }
+            double curH = heuristic(curPos, goalPos);
+            if (curH < bestH) {
+                bestH = curH;
+                best = curPos;
             }
             if (++expansions > maxExpansions) {
                 lastSearchExhausted = true;
-                return null;
+                return bestEffortPath(cameFrom, best, startH, bestH);
             }
             if ((expansions & 255) == 0 && !BotManager.consumePathBudget(256)) {
-                return null;
+                return bestEffortPath(cameFrom, best, startH, bestH);
             }
             double curG = gScore.getOrDefault(curPos, Double.MAX_VALUE);
             for (Neighbour nb : neighbours(curPos, opts)) {
@@ -364,7 +402,27 @@ public final class Navigator {
             }
         }
         lastSearchExhausted = true;
-        return null;
+        return bestEffortPath(cameFrom, best, startH, bestH);
+    }
+
+    /** Partial path to the closest node found, only if it made real progress. */
+    private List<BlockPos> bestEffortPath(Map<BlockPos, BlockPos> cameFrom, BlockPos best,
+                                          double startH, double bestH) {
+        if (best == null || bestH > startH - 1.5) {
+            return null;
+        }
+        return reconstruct(cameFrom, best);
+    }
+
+    private static List<BlockPos> reconstruct(Map<BlockPos, BlockPos> cameFrom, BlockPos end) {
+        List<BlockPos> path = new ArrayList<>();
+        BlockPos at = end;
+        while (at != null) {
+            path.add(at);
+            at = cameFrom.get(at);
+        }
+        Collections.reverse(path);
+        return path;
     }
 
     private double heuristic(BlockPos a, BlockPos b) {

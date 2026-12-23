@@ -1,0 +1,134 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'eclipse'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[7.0.3,8)'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'botcraft-1.21.1-forge'
+}
+
+// Minecraft 1.20.5 and newer require Java 21.
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['src/main/java', '../../shared/src/main/java']
+        }
+        resources {
+            srcDirs = ['src/main/resources', '../../shared/src/main/resources', 'src/main/templates']
+            srcDir 'src/generated/resources'
+        }
+    }
+}
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+
+    runs {
+        configureEach {
+            workingDir = layout.projectDirectory.dir('run')
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            systemProperty 'forge.logging.console.level', 'debug'
+            systemProperty 'forge.enabledGameTestNamespaces', mod_id
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        register('client')
+
+        register('server') {
+            args '--nogui'
+        }
+
+        register('gameTestServer')
+    }
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
+}
+
+tasks.withType(ProcessResources).configureEach {
+    def replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+// A previous runServer invocation may have populated the dev-only overlay
+// below. The normal classes directory is the authoritative published output;
+// ignore the duplicate copies if the jar task runs afterward.
+tasks.named('jar') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// ForgeGradle 7's userdev locator discovers META-INF/mods.toml from
+// build/resources/main but does not union the compiled classes directory into
+// that directory. Overlay the classes for the dev server only; the published
+// jar is still assembled normally by the jar task.
+def prepareForgeDevModClasses = tasks.register('prepareForgeDevModClasses', Copy) {
+    dependsOn tasks.named('classes')
+    from sourceSets.main.output.classesDirs
+    into layout.buildDirectory.dir('resources/main')
+}
+
+tasks.matching { it.name == 'runServer' }.configureEach {
+    dependsOn prepareForgeDevModClasses
+    // The copied classes are part of the botcraft mod directory above. Keeping
+    // the original classes directory on the Forge module path creates a second
+    // automatic module named "main", which exports the same packages as
+    // botcraft and prevents the dev server from resolving its module layer.
+    def devModClasses = sourceSets.main.output.classesDirs
+    runtimeClasspath.setFrom(sourceSets.main.runtimeClasspath.minus(devModClasses))
+    // ForgeGradle assigns the JavaExec classpath from a provider while the
+    // task is being realized, so apply this after that assignment.
+    doFirst {
+        classpath = classpath.minus(devModClasses)
+    }
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}

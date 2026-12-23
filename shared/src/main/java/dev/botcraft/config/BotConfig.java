@@ -3,7 +3,7 @@ package dev.botcraft.config;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import dev.botcraft.BotCraft;
-import net.fabricmc.loader.api.FabricLoader;
+import dev.botcraft.platform.Platform;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
@@ -37,6 +37,8 @@ public final class BotConfig {
     public boolean allowDigWhileTravelling = true;
     /** Bots fight hostile mobs and bosses instead of only fleeing them. */
     public boolean allowCombat = true;
+    /** When MineColonies is installed, bots may create and use a colony. */
+    public boolean allowMineColonies = true;
     /** Extra per-tick pathfinding budget (shared across bots, in node expansions). */
     public int pathfindingBudgetPerTick = 6000;
     /** Verbose "[BotCraft] Ada: ..." logging. Off by default to keep logs clean. */
@@ -50,11 +52,23 @@ public final class BotConfig {
     public java.util.List<String> botSkins = new java.util.ArrayList<>(java.util.List.of(
             "", "", "", "", "", "", "", "", "", ""));
 
+    public static final String MODE_INDEPENDENT = "independent";
+    public static final String MODE_ASSIST = "assist";
+
+    /**
+     * Working mode per bot slot: "independent" (follow its own goals and the
+     * team progression) or "assist" (stay with the nearest player, defend them,
+     * pick up drops and help mine what they are looking at).
+     */
+    public java.util.List<String> botModes = new java.util.ArrayList<>(java.util.List.of(
+            MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT,
+            MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT, MODE_INDEPENDENT));
+
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static Path file;
 
     public static BotConfig load() {
-        file = FabricLoader.getInstance().getConfigDir().resolve("botcraft.json");
+        file = Platform.get().configDir().resolve("botcraft.json");
         BotConfig cfg = new BotConfig();
         try {
             if (Files.exists(file)) {
@@ -97,6 +111,48 @@ public final class BotConfig {
         while (botSkins.size() < 10) {
             botSkins.add("");
         }
+        if (botModes == null) {
+            botModes = new ArrayList<>();
+        }
+        for (int i = 0; i < botModes.size(); i++) {
+            botModes.set(i, normaliseMode(botModes.get(i)));
+        }
+        while (botModes.size() < 10) {
+            botModes.add(MODE_INDEPENDENT);
+        }
+    }
+
+    public static String normaliseMode(String mode) {
+        if (mode != null && (mode.equalsIgnoreCase(MODE_ASSIST) || mode.equalsIgnoreCase("with_you")
+                || mode.equalsIgnoreCase("with you") || mode.equalsIgnoreCase("together"))) {
+            return MODE_ASSIST;
+        }
+        return MODE_INDEPENDENT;
+    }
+
+    /** Working mode configured for a bot slot index. */
+    public String modeForIndex(int index) {
+        if (botModes == null || index < 0 || index >= botModes.size()) {
+            return MODE_INDEPENDENT;
+        }
+        return normaliseMode(botModes.get(index));
+    }
+
+    /** Working mode configured for a bot name (slot lookup; unknown names are independent). */
+    public String modeForName(String name) {
+        return modeForIndex(botNames == null ? -1 : botNames.indexOf(name));
+    }
+
+    public void setModeForName(String name, String mode) {
+        int idx = botNames == null ? -1 : botNames.indexOf(name);
+        if (idx < 0) {
+            return;
+        }
+        while (botModes.size() <= idx) {
+            botModes.add(MODE_INDEPENDENT);
+        }
+        botModes.set(idx, normaliseMode(mode));
+        save();
     }
 
     /** ChatFormatting name configured for a bot slot index. */
@@ -140,7 +196,7 @@ public final class BotConfig {
 
     public synchronized void save() {
         if (file == null) {
-            file = FabricLoader.getInstance().getConfigDir().resolve("botcraft.json");
+            file = Platform.get().configDir().resolve("botcraft.json");
         }
         try {
             Files.createDirectories(file.getParent());

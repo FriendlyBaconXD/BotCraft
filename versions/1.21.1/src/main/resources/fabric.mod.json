@@ -12,7 +12,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.botcraft.BotCraft"
+      "dev.botcraft.fabric.BotCraftFabricEntry"
     ]
   },
   "mixins": [

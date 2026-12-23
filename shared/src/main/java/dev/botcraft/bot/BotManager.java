@@ -4,14 +4,13 @@ import com.mojang.authlib.GameProfile;
 import dev.botcraft.BotCraft;
 import dev.botcraft.ai.Goals;
 import dev.botcraft.config.BotConfig;
+import dev.botcraft.modcompat.ModAdapters;
 import dev.botcraft.platform.Platform;
 import dev.botcraft.util.Ids;
 import dev.botcraft.util.SkinService;
 import dev.botcraft.world.WorldData;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
@@ -132,9 +131,17 @@ public final class BotManager {
         reconcilePopulation(false);
     }
 
-    public static void registerLifecycle() {
-        ServerLifecycleEvents.SERVER_STARTED.register(BotManager::onServerStarted);
-        ServerTickEvents.END_SERVER_TICK.register(BotManager::onServerTick);
+    /** Loader-independent lifecycle entry points (wired up by each platform). */
+    public static void handleServerStarted(MinecraftServer startedServer) {
+        onServerStarted(startedServer);
+    }
+
+    public static void handleServerTick(MinecraftServer tickServer) {
+        onServerTick(tickServer);
+    }
+
+    public static void handleServerStopping(MinecraftServer stoppingServer) {
+        shutdown(stoppingServer);
     }
 
     private static void onServerStarted(MinecraftServer startedServer) {
@@ -145,6 +152,7 @@ public final class BotManager {
         respawnDueAt.clear();
         keepInvRespawns.clear();
         spawnQueue.clear();
+        ModAdapters.reset();
         WorldData.load(startedServer);
         lastAppliedNames = snapshotNames();
         SkinService.prefetch(BotCraft.config.botSkins);
@@ -447,6 +455,7 @@ public final class BotManager {
             brain.record().deaths++;
             brain.setTask(null);
         }
+        ModAdapters.onBotDeath(player);
         boolean keepInv = false;
         try {
             keepInv = Platform.get().keepInventoryEnabled((ServerLevel) player.level());
@@ -548,6 +557,7 @@ public final class BotManager {
                 respawnPos.getX() + 0.5, respawnPos.getY() + 0.1, respawnPos.getZ() + 0.5, fresh.getYRot(), 0f);
         // belt-and-braces: keep retrying the exact snap until the chunk exists
         pendingExactSnaps.put(id, respawnPos.immutable());
+        ModAdapters.onBotRespawn(fresh);
         applyNameColors();
         if (BotCraft.config.chattyBots) {
             brain.say("Back again!");
@@ -591,6 +601,7 @@ public final class BotManager {
             BotCraft.LOGGER.error("[BotCraft] shutdown save failed: {}", t.toString());
         }
         brains.clear();
+        ModAdapters.reset();
     }
 
     // ---- per-bot tick (called from BotPlayer.tick) ----

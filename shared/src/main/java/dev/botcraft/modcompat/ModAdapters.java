@@ -6,6 +6,7 @@ import dev.botcraft.bot.BotBrain;
 import dev.botcraft.platform.Platform;
 import dev.botcraft.world.Blueprint;
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
@@ -16,7 +17,11 @@ public final class ModAdapters {
     private ModAdapters() {
     }
 
-    private static final List<ModAdapter> ADAPTERS = List.of(new CreateAdapter());
+    private static final List<ModAdapter> ADAPTERS = List.of(
+            new CreateAdapter(),
+            new GravestoneAdapter(),
+            new MineColoniesAdapter()
+    );
 
     public static List<ModAdapter> active() {
         List<ModAdapter> out = new ArrayList<>();
@@ -56,6 +61,46 @@ public final class ModAdapters {
                 }
             } catch (Throwable t) {
                 BotCraft.LOGGER.warn("[BotCraft] adapter {} periodic failed: {}", adapter.modId(), t.getMessage());
+            }
+        }
+        return null;
+    }
+
+    public static void onBotDeath(ServerPlayer player) {
+        for (ModAdapter adapter : active()) {
+            try {
+                adapter.onBotDeath(player);
+            } catch (Throwable t) {
+                BotCraft.LOGGER.warn("[BotCraft] adapter {} death hook failed: {}", adapter.modId(), t.getMessage());
+            }
+        }
+    }
+
+    public static void onBotRespawn(ServerPlayer player) {
+        for (ModAdapter adapter : active()) {
+            try {
+                adapter.onBotRespawn(player);
+            } catch (Throwable t) {
+                BotCraft.LOGGER.warn("[BotCraft] adapter {} respawn hook failed: {}", adapter.modId(), t.getMessage());
+            }
+        }
+    }
+
+    public static void reset() {
+        for (ModAdapter adapter : ADAPTERS) {
+            try {
+                adapter.reset();
+            } catch (Throwable t) {
+                BotCraft.LOGGER.debug("[BotCraft] adapter {} reset failed: {}", adapter.modId(), t.getMessage());
+            }
+        }
+    }
+
+    @Nullable
+    public static MineColoniesAdapter mineColonies() {
+        for (ModAdapter adapter : ADAPTERS) {
+            if (adapter instanceof MineColoniesAdapter mc) {
+                return mc;
             }
         }
         return null;

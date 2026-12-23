@@ -1,4 +1,4 @@
-# BotCraft — autonomous bot players for Minecraft (Fabric)
+# BotCraft — autonomous bot players for Minecraft
 
 BotCraft adds up to **10 server-side bot players** to your world. They are real
 `ServerPlayer`s (inventories, health, hunger, XP, death/respawn, physics — the
@@ -7,7 +7,7 @@ on-server AI with pathfinding, mining, crafting, building, farming, dimension
 travel and boss fighting. Zero setup needed: drop the mod in, bots spawn by
 themselves and start working.
 
-- **Minecraft 1.21.1** — Fabric Loader 0.20.1+, Fabric API 0.116.x, Java 21 runtime
+- **Minecraft 1.21.1** — Fabric, Forge 52.1.22, or NeoForge 21.1.268; Java 21 runtime
 - **Minecraft 26.4.1** — Fabric Loader 0.20.1+, Fabric API 0.170.x, Java 25 runtime
 
 ## What the bots do (hands-off progression)
@@ -51,9 +51,15 @@ BotCraft detects other mods at runtime and adapts structurally:
 - Any block entity implementing vanilla `Container` works as storage.
 - **Create** gets a dedicated bridge: the builder adds a water wheel, shafts,
   cogwheels, a mechanical press, millstone and depot to the base, crafts the
-  pieces, and farmers feed the millstone (wheat → flour) automatically.
+  pieces, and farmers feed the millstone (wheat -> flour) automatically.
+- **Gravestone** (henkelmax) gets a dedicated bridge: when a bot dies, BotCraft
+  recovers the grave's loot for the bot on respawn and clears the grave contents
+  to avoid duplication.
+- **MineColonies** gets a dedicated bridge: the lead bot can found a MineColonies
+  colony and place a Town Hall automatically (or on command), so bots can use the
+  MineColonies colony system.
 
-Adapters are optional — BotCraft works fully with zero other mods.
+Adapters are optional - BotCraft works fully with zero other mods.
 
 ## Config (`config/botcraft.json`, created on first run)
 
@@ -65,56 +71,66 @@ Adapters are optional — BotCraft works fully with zero other mods.
 | `allowNether` / `allowEnd` | true | Dimension expeditions |
 | `allowBuilding` / `allowFarming` | true | Base building / farms |
 | `allowCombat` | true | Fighting hostiles and bosses |
+| `allowMineColonies` | true | Auto-found a MineColonies colony when MineColonies is installed |
 | `allowDigWhileTravelling` | true | Tunnelling while pathing |
 | `pathfindingBudgetPerTick` | 6000 | Shared A* budget (server performance dial) |
 | `debug` | false | Verbose per-bot task logging |
 | `chattyBots` | true | Bots announce what they're doing / planning next in chat |
 | `botNameColors` | per-slot colours | Team colour per bot (tab list + nameplate) |
 | `botSkins` | empty = default | Minecraft username to import each bot's skin from |
+| `botModes` | all `independent` | Per bot: `independent` (own goals) or `assist` (work with the nearest player) |
+
+Per-bot working mode is also in the pause-menu **BotCraft Settings** screen:
+each bot row has a **Mode** button that switches between *Independent* and
+*With you*. In *With you* mode the bot follows the nearest real player,
+defends them, picks up drops and helps mine what the player is aiming at
+(falling back to normal team work when no player is nearby).
 
 Bots persist like players: inventories/positions in vanilla playerdata,
 team state (base, farm, portals, progression) in `<world>/botcraft/state.json`.
 
-## Commands (`/botcraft`, operator level 2+)
+## Commands (`/bot`, operator level 2+)
 
 ```
-/botcraft status                  list bots, health, position, current task
-/botcraft stage                   team progression + detected mod bridges
-/botcraft setcount <0-10>         change bot count (saved to config)
-/botcraft spawn [name]            spawn a bot now
-/botcraft despawn <name|all>      remove a bot (its playerdata is saved)
-/botcraft task <bot> <task> [x y z]
-/botcraft goto <bot> <x> <y> <z>  send one bot somewhere
-/botcraft clear <bot>             back to autonomous tasks
-/botcraft tp <bot>                teleport a bot to you
-/botcraft reload                  re-read config/botcraft.json
+/bot status                  list bots, health, position, current task
+/bot stage                   team progression + detected mod bridges
+/bot setcount <0-10>         change bot count (saved to config)
+/bot spawn [name]            spawn a bot now
+/bot despawn <name|all>      remove a bot (its playerdata is saved)
+/bot task <bot> <task> [x y z]
+/bot goto <bot> <x> <y> <z>  send one bot somewhere
+/bot clear <bot>             back to autonomous tasks
+/bot mode <bot|all> <independent|assist>  work alone or with the nearest player
+/bot tp <bot>                teleport a bot to you
+/bot colony <status|bot|all>  show/create MineColonies colony for bot(s)
+/bot reload                  re-read config/botcraft.json
 ```
 
 Tasks for `task`: `idle`, `gather`, `mine`, `farm`, `build`, `explore`,
 `sleep`, `deposit`, `combat`, `eat`, `goto`.
 
-### `/botcraft tell` — command any number of bots at once
+### `/bot tell` — command any number of bots at once
 
 ```
-/botcraft tell <bots> <task> [x y z]
-/botcraft tell <bots> say <message...>
-/botcraft tell <bots> clear
+/bot tell <bots> <task> [x y z]
+/bot tell <bots> say <message...>
+/bot tell <bots> clear
 ```
 
 `<bots>` accepts: a name (`Ada`), several names (`Ada,Babbage`), everyone
 (`all` or `*`), a **count** (`3` = first three bots), or a **range**
-(`2-4` = bots #2–#4 in config order). (Under `/botcraft` because vanilla
+(`2-4` = bots #2-#4 in config order). (Under `/bot` because vanilla
 already owns bare `/tell` for whispering.)
 
 Examples:
 
 ```
-/botcraft tell all sleep
-/botcraft tell 2 gather
-/botcraft tell Ada,Babbage goto 100 64 200
-/botcraft tell 2-4 farm
-/botcraft tell all say hello!
-/botcraft tell all clear
+/bot tell all sleep
+/bot tell 2 gather
+/bot tell Ada,Babbage goto 100 64 200
+/bot tell 2-4 farm
+/bot tell all say hello!
+/bot tell all clear
 ```
 
 Bots also chatter on their own: they announce task changes ("Building at the
@@ -142,12 +158,22 @@ compiles to Java 21 bytecode), with a JDK 21+ also fine for running 1.21.1.
 
 ```bash
 cd versions/1.21.1 && ./gradlew build   # -> build/libs/botcraft-1.21.1-<version>.jar
+cd versions/1.21.1-forge && ./gradlew build
+cd versions/1.21.1-neoforge && ./gradlew build
 cd versions/26.4.1  && ./gradlew build   # -> build/libs/botcraft-26.4.1-<version>.jar
 ```
 
-Layout: `shared/` holds all AI/gameplay code (compiled into both versions);
-each `versions/<mc>/` directory contains only the thin per-version platform
-glue (fake-player creation, crafting bridge, structure locating).
+The NeoForge Modrinth pack is generated with:
+
+```bash
+node modpack/build-mrpack.js
+```
+
+which produces `BotCraft-1.21.1-NeoForge.mrpack`.
+
+Layout: `shared/` holds all AI/gameplay code (compiled into each loader);
+each `versions/<mc>-<loader>/` directory contains only the thin per-loader
+platform glue (fake-player creation, crafting bridge, structure locating).
 
 ## Notes & honest limitations
 

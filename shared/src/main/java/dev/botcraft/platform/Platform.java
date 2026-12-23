@@ -125,4 +125,15 @@ public interface Platform {
 
     /** Sets a scoreboard team's colour from a ChatFormatting/TeamColor name (team type differs per version). */
     void setTeamColor(Object team, String colorName);
+
+    /** Loader config directory (Fabric: config/, NeoForge: config/). */
+    java.nio.file.Path configDir();
+
+    /** Registers server lifecycle callbacks with this loader's event system. */
+    void registerLifecycle(java.util.function.Consumer<MinecraftServer> onStarted,
+                           java.util.function.Consumer<MinecraftServer> onTick,
+                           java.util.function.Consumer<MinecraftServer> onStopping);
+
+    /** Registers a command-tree registrar with this loader's command system. */
+    void registerCommands(java.util.function.Consumer<com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack>> registrar);
 }

@@ -1,5 +1,6 @@
 package dev.botcraft.client;
 
+import dev.botcraft.config.BotConfig;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -25,6 +26,7 @@ public class BotCraftSettingsScreen extends Screen {
     private final EditBox[] nameBoxes = new EditBox[10];
     private final EditBox[] skinBoxes = new EditBox[10];
     private final Button[] colorButtons = new Button[10];
+    private final Button[] modeButtons = new Button[10];
 
     public BotCraftSettingsScreen(Screen parent) {
         super(Component.literal("BotCraft Settings"));
@@ -119,17 +121,28 @@ public class BotCraftSettingsScreen extends Screen {
             this.addRenderableWidget(colorButton);
             colorButtons[i] = colorButton;
 
-            EditBox skinBox = new EditBox(this.font, left + 290, y, 200, 20, Component.literal("Skin username"));
+            EditBox skinBox = new EditBox(this.font, left + 290, y, 180, 20, Component.literal("Skin username"));
             skinBox.setValue(model.skins[i]);
             skinBox.setHint(Component.literal("skin username (optional)"));
             skinBox.setMaxLength(16);
             this.addRenderableWidget(skinBox);
             skinBoxes[i] = skinBox;
+
+            Button modeButton = Button.builder(modeLabel(idx), b -> {
+                syncFromBoxes();
+                model.modes[idx] = isAssist(model.modes[idx])
+                        ? BotConfig.MODE_INDEPENDENT
+                        : BotConfig.MODE_ASSIST;
+                b.setMessage(modeLabel(idx));
+            }).bounds(left + 478, y, 150, 20).build();
+            this.addRenderableWidget(modeButton);
+            modeButtons[i] = modeButton;
         }
         for (int i = rows; i < 10; i++) {
             nameBoxes[i] = null;
             skinBoxes[i] = null;
             colorButtons[i] = null;
+            modeButtons[i] = null;
         }
 
         int bottomY = this.height - 28;
@@ -160,6 +173,14 @@ public class BotCraftSettingsScreen extends Screen {
         return Component.literal(display).withStyle(formattingOf(model.colors[idx]));
     }
 
+    private static boolean isAssist(String mode) {
+        return BotConfig.MODE_ASSIST.equals(BotConfig.normaliseMode(mode));
+    }
+
+    private Component modeLabel(int idx) {
+        return Component.literal("Mode: " + (isAssist(model.modes[idx]) ? "With you" : "Independent"));
+    }
+
     private void saveAndClose() {
         syncFromBoxes();
         model.applyToConfig();
@@ -185,6 +206,7 @@ public class BotCraftSettingsScreen extends Screen {
         graphics.text(this.font, "Name", 44, 116, 0xAAAAAA);
         graphics.text(this.font, "Name colour", 172, 116, 0xAAAAAA);
         graphics.text(this.font, "Skin (import by username)", 310, 116, 0xAAAAAA);
+        graphics.text(this.font, "Works with", 498, 116, 0xAAAAAA);
         int rows = displayRows();
         for (int i = 0; i < rows; i++) {
             graphics.text(this.font, "#" + (i + 1), 20, 130 + i * 24 + 6, 0xAAAAAA);

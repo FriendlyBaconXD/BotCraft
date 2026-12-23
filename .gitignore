@@ -3,3 +3,8 @@ build/
 run/
 *.log
 *.class
+
+# large local artifacts (third-party mod jars, packaged builds)
+versions/*/libs/
+versions/*.zip
+BotCraft-*.mrpack
