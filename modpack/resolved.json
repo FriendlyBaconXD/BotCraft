@@ -243,18 +243,6 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "nfn13YXA",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "nvQzSEkH",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
         "project_id": "Ck4E7v7R",
         "file_name": null,
         "dependency_type": "required"
@@ -280,6 +268,18 @@
       {
         "version_id": null,
         "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nfn13YXA",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nvQzSEkH",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -348,7 +348,7 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "jtmvUHXj",
+        "project_id": "vvuO3ImH",
         "file_name": null,
         "dependency_type": "optional"
       },
@@ -360,7 +360,7 @@
       },
       {
         "version_id": null,
-        "project_id": "vvuO3ImH",
+        "project_id": "jtmvUHXj",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -958,24 +958,6 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "fFEIiSDQ",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "EsAfCjCV",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "u6dRKJwZ",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
         "project_id": "R2OftAxM",
         "file_name": null,
         "dependency_type": "required"
@@ -991,6 +973,24 @@
         "project_id": "QC7N8ljN",
         "file_name": null,
         "dependency_type": "incompatible"
+      },
+      {
+        "version_id": null,
+        "project_id": "fFEIiSDQ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "EsAfCjCV",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
       }
     ]
   },
@@ -1170,13 +1170,13 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "uy4Cnpcm",
+        "project_id": "aaRl8GiW",
         "file_name": null,
         "dependency_type": "required"
       },
       {
         "version_id": null,
-        "project_id": "aaRl8GiW",
+        "project_id": "uy4Cnpcm",
         "file_name": null,
         "dependency_type": "required"
       }
@@ -1326,6 +1326,12 @@
     "deps": [
       {
         "version_id": null,
+        "project_id": "Ck4E7v7R",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
         "project_id": "UhW5uCKw",
         "file_name": null,
         "dependency_type": "required"
@@ -1333,12 +1339,6 @@
       {
         "version_id": null,
         "project_id": "XxWD5pD3",
-        "file_name": null,
-        "dependency_type": "required"
-      },
-      {
-        "version_id": null,
-        "project_id": "Ck4E7v7R",
         "file_name": null,
         "dependency_type": "required"
       }
@@ -1600,6 +1600,26 @@
     "deps": []
   },
   {
+    "slug": "hearth-and-harvest",
+    "title": "hearth-and-harvest",
+    "project_id": "8EEEXOzj",
+    "version_id": "hOEbGYD8",
+    "version_number": "1.4.3",
+    "file": "https://cdn.modrinth.com/data/8EEEXOzj/versions/hOEbGYD8/hearthandharvest-1.21.1-1.4.3.jar",
+    "filename": "hearthandharvest-1.21.1-1.4.3.jar",
+    "sha1": "5e67ba0a79a4a85be9ba608fc53d24eb02427017",
+    "sha512": "29300579d60cee1bc48382ece8ebc3384639be96e87f2b90dc18e750c40bb5b7bc78784a43ca11592816bc9ad6b79f1218838f51d000a27b5b78b887fe62745c",
+    "size": 2906843,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
     "slug": "item-highlighter",
     "title": "item-highlighter",
     "project_id": "cVNW5lr6",
@@ -1707,13 +1727,13 @@
       },
       {
         "version_id": null,
-        "project_id": "DOUdJVEm",
+        "project_id": "bXX9h73M",
         "file_name": null,
         "dependency_type": "optional"
       },
       {
         "version_id": null,
-        "project_id": "bXX9h73M",
+        "project_id": "DOUdJVEm",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -1814,7 +1834,7 @@
       },
       {
         "version_id": null,
-        "project_id": "gedNE4y2",
+        "project_id": "8BmcQJ2H",
         "file_name": null,
         "dependency_type": "required"
       },
@@ -1826,7 +1846,7 @@
       },
       {
         "version_id": null,
-        "project_id": "8BmcQJ2H",
+        "project_id": "gedNE4y2",
         "file_name": null,
         "dependency_type": "required"
       }
@@ -1894,6 +1914,39 @@
     ]
   },
   {
+    "slug": "kambrik",
+    "title": "kambrik",
+    "project_id": "zfbCkvdZ",
+    "version_id": "rCSmCZpX",
+    "version_number": "8.0.0-beta.2",
+    "file": "https://cdn.modrinth.com/data/zfbCkvdZ/versions/rCSmCZpX/kambrik-neoforge-8.0.0-beta.2.jar",
+    "filename": "kambrik-neoforge-8.0.0-beta.2.jar",
+    "sha1": "9e41688287925e7a65375d96f32eefca7ab2a821",
+    "sha512": "c110728232ca6eb63df43c404cc1e9c6c4e1ba22f266de71faa665a2a07efaef2941fae13117a496782747ae3f84b1706fb017a860cc0ff7876077d4f0d91984",
+    "size": 436428,
+    "environment": "client_and_server",
+    "game_versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
     "slug": "kotlin-for-forge",
     "title": "kotlin-for-forge",
     "project_id": "ordsPcFz",
@@ -1945,13 +1998,13 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "iHLDc0eo",
+        "project_id": "sk9knFPE",
         "file_name": null,
         "dependency_type": "required"
       },
       {
         "version_id": null,
-        "project_id": "sk9knFPE",
+        "project_id": "iHLDc0eo",
         "file_name": null,
         "dependency_type": "required"
       }
@@ -2017,6 +2070,26 @@
     "sha512": "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57",
     "size": 1023751,
     "environment": "server_only",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "deps": []
+  },
+  {
+    "slug": "lodestonelib",
+    "title": "lodestonelib",
+    "project_id": "bN3xUWdo",
+    "version_id": "CohX6yP1",
+    "version_number": "1.8.2",
+    "file": "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar",
+    "filename": "lodestone-1.21.1-1.8.2.jar",
+    "sha1": "d1f7c638fac5192e01b1873f27e694a3c262ad11",
+    "sha512": "6917080339b982d96cb4a7c98205ade5d89730191bc9113f4f8cd36bb1a760a91ad2421c8869c7063f8dea22a200d7d1896e0bb5e0e64119bb7590e32a998a23",
+    "size": 818829,
+    "environment": "client_and_server",
     "game_versions": [
       "1.21.1"
     ],
@@ -2233,67 +2306,7 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "bcOsQHnC",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "u6dRKJwZ",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "nvQzSEkH",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "R2OftAxM",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "gu7yAYhd",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "EiEOyeoL",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "fRiHVvU7",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "Xg35A4rS",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "Eyw0UxEx",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
         "project_id": "XxWD5pD3",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "6AQIaxuO",
         "file_name": null,
         "dependency_type": "optional"
       },
@@ -2306,6 +2319,66 @@
       {
         "version_id": null,
         "project_id": "qXkLFB0L",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "gu7yAYhd",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Eyw0UxEx",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "R2OftAxM",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "fRiHVvU7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "bcOsQHnC",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "EiEOyeoL",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "6AQIaxuO",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "nvQzSEkH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "Xg35A4rS",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -2543,13 +2616,13 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "Rw1NrDzF",
+        "project_id": "C95ReXie",
         "file_name": null,
         "dependency_type": "required"
       },
       {
         "version_id": null,
-        "project_id": "C95ReXie",
+        "project_id": "Rw1NrDzF",
         "file_name": null,
         "dependency_type": "required"
       }
@@ -2657,18 +2730,6 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "692GClaE",
-        "file_name": null,
-        "dependency_type": "required"
-      },
-      {
-        "version_id": null,
-        "project_id": "uOVMgoil",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
         "project_id": "PuyPazRT",
         "file_name": null,
         "dependency_type": "required"
@@ -2676,6 +2737,24 @@
       {
         "version_id": null,
         "project_id": "u6dRKJwZ",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "692GClaE",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
+        "project_id": "uOVMgoil",
         "file_name": null,
         "dependency_type": "optional"
       },
@@ -2690,12 +2769,6 @@
         "project_id": "fRiHVvU7",
         "file_name": null,
         "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "vvuO3ImH",
-        "file_name": null,
-        "dependency_type": "required"
       }
     ]
   },
@@ -2713,27 +2786,6 @@
     "environment": "client_and_server",
     "game_versions": [
       "1.21.1"
-    ],
-    "loaders": [
-      "neoforge"
-    ],
-    "deps": []
-  },
-  {
-    "slug": "open-parties-and-claims",
-    "title": "open-parties-and-claims",
-    "project_id": "gF3BGWvG",
-    "version_id": "ZekDWLzZ",
-    "version_number": "neoforge-1.21.1-0.34.1",
-    "file": "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-    "filename": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-    "sha1": "2173577940e069adf64fec02748a991a63bc0f98",
-    "sha512": "cb43838600b6dd2532ae6ca989aa78e698ba838103e39f38dd9a26b805b52a30c15b13c60206861c3b335bdc35edd37ea7d2d7fe98dc829e277534883abe126f",
-    "size": 2051671,
-    "environment": "server_only_client_optional",
-    "game_versions": [
-      "1.21.1",
-      "1.21"
     ],
     "loaders": [
       "neoforge"
@@ -3158,13 +3210,13 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "QDNS5oAT",
+        "project_id": "LOpKHB2A",
         "file_name": null,
         "dependency_type": "optional"
       },
       {
         "version_id": null,
-        "project_id": "LOpKHB2A",
+        "project_id": "QDNS5oAT",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -3211,37 +3263,7 @@
     "deps": [
       {
         "version_id": null,
-        "project_id": "vRYk0bv7",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "DMu0oBKf",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "b1fMg6sH",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "BAscRYKm",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
         "project_id": "u6dRKJwZ",
-        "file_name": null,
-        "dependency_type": "optional"
-      },
-      {
-        "version_id": null,
-        "project_id": "vvuO3ImH",
         "file_name": null,
         "dependency_type": "optional"
       },
@@ -3254,6 +3276,36 @@
       {
         "version_id": null,
         "project_id": "WRaRZdTd",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "DMu0oBKf",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "BAscRYKm",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vRYk0bv7",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "vvuO3ImH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
+        "project_id": "b1fMg6sH",
         "file_name": null,
         "dependency_type": "optional"
       }
@@ -3306,6 +3358,12 @@
       },
       {
         "version_id": null,
+        "project_id": "b1fMg6sH",
+        "file_name": null,
+        "dependency_type": "optional"
+      },
+      {
+        "version_id": null,
         "project_id": "vRYk0bv7",
         "file_name": null,
         "dependency_type": "optional"
@@ -3324,13 +3382,7 @@
       },
       {
         "version_id": null,
-        "project_id": "nmoqTijg",
-        "file_name": null,
-        "dependency_type": "required"
-      },
-      {
-        "version_id": null,
-        "project_id": "b1fMg6sH",
+        "project_id": "BAscRYKm",
         "file_name": null,
         "dependency_type": "optional"
       },
@@ -3342,9 +3394,9 @@
       },
       {
         "version_id": null,
-        "project_id": "BAscRYKm",
+        "project_id": "nmoqTijg",
         "file_name": null,
-        "dependency_type": "optional"
+        "dependency_type": "required"
       }
     ]
   },
@@ -3587,6 +3639,12 @@
     "deps": [
       {
         "version_id": null,
+        "project_id": "8hDz9Joi",
+        "file_name": null,
+        "dependency_type": "required"
+      },
+      {
+        "version_id": null,
         "project_id": "gJiy6dk4",
         "file_name": null,
         "dependency_type": "required"
@@ -3594,12 +3652,6 @@
       {
         "version_id": null,
         "project_id": "sYxN4jC2",
-        "file_name": null,
-        "dependency_type": "required"
-      },
-      {
-        "version_id": null,
-        "project_id": "8hDz9Joi",
         "file_name": null,
         "dependency_type": "required"
       }

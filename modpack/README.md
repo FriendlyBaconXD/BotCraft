@@ -17,4 +17,19 @@ environment flags. The BotCraft NeoForge jar is bundled in
 
 `applied-botanics` is intentionally excluded: its required Botania dependency
 has no NeoForge 1.21.1 release, so including it would make the pack
-unsatisfiable.
+unsatisfiable. `open-parties-and-claims` is excluded too: version 0.34.1
+(latest) crashes the server with an NPE in its party synchronizer as soon as a
+BotCraft bot player joins.
+
+## Testing before publishing
+
+```powershell
+node modpack/test-mrpack.js
+```
+
+Validates the generated `.mrpack`: zip layout (forward-slash paths), bundled
+BotCraft jar override, index metadata (formatVersion/game/dependencies/env
+flags/unique paths) and downloads every listed mod to verify its sha1, sha512
+and size. Add `--offline` for structure checks only, or
+`--install-server <run/mods dir>` to also copy the server-compatible mods into
+a dev run for a boot test.

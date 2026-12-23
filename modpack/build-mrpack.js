@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { execFileSync } = require('node:child_process');
+const zlib = require('node:zlib');
 
 const ROOT = path.resolve(__dirname, '..');
 const MODPACK = __dirname;
@@ -22,10 +22,12 @@ const STAGING = path.join(
   'botcraft-mrpack-stage',
 );
 const API = 'https://api.modrinth.com/v2';
-// Applied Botanics is NeoForge-compatible, but its required Botania dependency
-// has no NeoForge 1.21.1 release. Do not ship a pack with an unsatisfiable
-// required dependency.
-const EXCLUDED_SLUGS = new Set(['applied-botanics']);
+// Slugs intentionally left out of the pack:
+// - applied-botanics: NeoForge-compatible, but its required Botania dependency
+//   has no NeoForge 1.21.1 release (unsatisfiable required dependency).
+// - open-parties-and-claims: crashes the server with an NPE in its party
+//   synchronizer as soon as a BotCraft bot player joins (0.34.1, latest).
+const EXCLUDED_SLUGS = new Set(['applied-botanics', 'open-parties-and-claims']);
 
 const direct = JSON.parse(
   fs.readFileSync(path.join(MODPACK, 'verified.json'), 'utf8'),
@@ -118,6 +120,75 @@ function mrpackEnvironment(environment) {
     return { client: 'optional', server: 'required' };
   }
   return { client: 'required', server: 'required' };
+}
+
+// Minimal zip writer: Compress-Archive on Windows stores entry names with
+// backslashes, which violates the .mrpack spec (forward slashes required), so
+// the pack is written here instead.
+let crcTable = null;
+
+function crc32(buf) {
+  if (!crcTable) {
+    crcTable = new Int32Array(256);
+    for (let n = 0; n < 256; n++) {
+      let c = n;
+      for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+      crcTable[n] = c;
+    }
+  }
+  let c = -1;
+  for (let i = 0; i < buf.length; i++) c = (c >>> 8) ^ crcTable[(c ^ buf[i]) & 0xff];
+  return (c ^ -1) >>> 0;
+}
+
+/** entries: Map<string, Buffer> keyed by forward-slash paths. */
+function writeZip(file, entries) {
+  const locals = [];
+  const centrals = [];
+  let offset = 0;
+  for (const [name, data] of entries) {
+    const nameBuf = Buffer.from(name, 'utf8');
+    const compressed = zlib.deflateRawSync(data);
+    const crc = crc32(data);
+
+    const local = Buffer.alloc(30 + nameBuf.length);
+    local.writeUInt32LE(0x04034b50, 0);
+    local.writeUInt16LE(20, 4); // version needed
+    local.writeUInt16LE(0, 6); // flags
+    local.writeUInt16LE(8, 8); // deflate
+    local.writeUInt16LE(0, 10); // time
+    local.writeUInt16LE(0x21, 12); // date 1980-01-01
+    local.writeUInt32LE(crc, 14);
+    local.writeUInt32LE(compressed.length, 18);
+    local.writeUInt32LE(data.length, 22);
+    local.writeUInt16LE(nameBuf.length, 26);
+    nameBuf.copy(local, 30);
+    locals.push(local, compressed);
+
+    const central = Buffer.alloc(46 + nameBuf.length);
+    central.writeUInt32LE(0x02014b50, 0);
+    central.writeUInt16LE(20, 4); // version made by
+    central.writeUInt16LE(20, 6); // version needed
+    central.writeUInt16LE(8, 10); // deflate
+    central.writeUInt16LE(0x21, 14); // date
+    central.writeUInt32LE(crc, 16);
+    central.writeUInt32LE(compressed.length, 20);
+    central.writeUInt32LE(data.length, 24);
+    central.writeUInt16LE(nameBuf.length, 28);
+    central.writeUInt32LE(offset, 42);
+    nameBuf.copy(central, 46);
+    centrals.push(central);
+
+    offset += local.length + compressed.length;
+  }
+  const centralSize = centrals.reduce((n, b) => n + b.length, 0);
+  const eocd = Buffer.alloc(22);
+  eocd.writeUInt32LE(0x06054b50, 0);
+  eocd.writeUInt16LE(entries.size, 8);
+  eocd.writeUInt16LE(entries.size, 10);
+  eocd.writeUInt32LE(centralSize, 12);
+  eocd.writeUInt32LE(offset, 16);
+  fs.writeFileSync(file, Buffer.concat([...locals, ...centrals, eocd]));
 }
 
 async function withConcurrency(items, limit, fn) {
@@ -226,30 +297,13 @@ async function main() {
     )}\n`,
   );
 
-  fs.rmSync(STAGING, { recursive: true, force: true });
-  fs.mkdirSync(path.join(STAGING, 'overrides', 'mods'), { recursive: true });
-  fs.copyFileSync(
-    INDEX_PATH,
-    path.join(STAGING, 'modrinth.index.json'),
+  const zipEntries = new Map();
+  zipEntries.set('modrinth.index.json', fs.readFileSync(INDEX_PATH));
+  zipEntries.set(
+    `overrides/mods/${path.basename(BOTCRAFT_JAR)}`,
+    fs.readFileSync(BOTCRAFT_JAR),
   );
-  fs.copyFileSync(
-    BOTCRAFT_JAR,
-    path.join(STAGING, 'overrides', 'mods', path.basename(BOTCRAFT_JAR)),
-  );
-
-  if (fs.existsSync(OUTPUT_PATH)) fs.rmSync(OUTPUT_PATH, { force: true });
-  execFileSync(
-    'powershell.exe',
-    [
-      '-NoProfile',
-      '-NonInteractive',
-      '-Command',
-      `$zip = '${OUTPUT_PATH}.zip'; ` +
-        `Compress-Archive -Path '${STAGING}\\*' -DestinationPath $zip -Force; ` +
-        `Move-Item -Path $zip -Destination '${OUTPUT_PATH}' -Force`,
-    ],
-    { stdio: 'inherit' },
-  );
+  writeZip(OUTPUT_PATH, zipEntries);
 
   console.log(`Modrinth files: ${files.length}`);
   console.log(`Index: ${INDEX_PATH}`);

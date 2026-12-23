@@ -876,6 +876,21 @@
       "fileSize": 9332340
     },
     {
+      "path": "mods/hearthandharvest-1.21.1-1.4.3.jar",
+      "hashes": {
+        "sha1": "5e67ba0a79a4a85be9ba608fc53d24eb02427017",
+        "sha512": "29300579d60cee1bc48382ece8ebc3384639be96e87f2b90dc18e750c40bb5b7bc78784a43ca11592816bc9ad6b79f1218838f51d000a27b5b78b887fe62745c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8EEEXOzj/versions/hOEbGYD8/hearthandharvest-1.21.1-1.4.3.jar"
+      ],
+      "fileSize": 2906843
+    },
+    {
       "path": "mods/Highlighter-1.21-neoforge-1.1.11.jar",
       "hashes": {
         "sha1": "22d29eba774530b40a540fdf5ce2d14d89bbe036",
@@ -1026,6 +1041,21 @@
       "fileSize": 7104181
     },
     {
+      "path": "mods/kambrik-neoforge-8.0.0-beta.2.jar",
+      "hashes": {
+        "sha1": "9e41688287925e7a65375d96f32eefca7ab2a821",
+        "sha512": "c110728232ca6eb63df43c404cc1e9c6c4e1ba22f266de71faa665a2a07efaef2941fae13117a496782747ae3f84b1706fb017a860cc0ff7876077d4f0d91984"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/zfbCkvdZ/versions/rCSmCZpX/kambrik-neoforge-8.0.0-beta.2.jar"
+      ],
+      "fileSize": 436428
+    },
+    {
       "path": "mods/kotlinforforge-5.13.0-all.jar",
       "hashes": {
         "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
@@ -1099,6 +1129,21 @@
         "https://cdn.modrinth.com/data/XaDC71GB/versions/cZu4cHY3/lithostitched-1.8.1-neoforge-21.1.jar"
       ],
       "fileSize": 1023751
+    },
+    {
+      "path": "mods/lodestone-1.21.1-1.8.2.jar",
+      "hashes": {
+        "sha1": "d1f7c638fac5192e01b1873f27e694a3c262ad11",
+        "sha512": "6917080339b982d96cb4a7c98205ade5d89730191bc9113f4f8cd36bb1a760a91ad2421c8869c7063f8dea22a200d7d1896e0bb5e0e64119bb7590e32a998a23"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar"
+      ],
+      "fileSize": 818829
     },
     {
       "path": "mods/mahoutsukai-1.21.1-v1.36.32.jar",
@@ -1474,21 +1519,6 @@
         "https://cdn.modrinth.com/data/DGiq4ZSW/versions/ja5Qg1xw/oceansdelight-neoforge-1.0.4-1.21.1.jar"
       ],
       "fileSize": 117108
-    },
-    {
-      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-      "hashes": {
-        "sha1": "2173577940e069adf64fec02748a991a63bc0f98",
-        "sha512": "cb43838600b6dd2532ae6ca989aa78e698ba838103e39f38dd9a26b805b52a30c15b13c60206861c3b335bdc35edd37ea7d2d7fe98dc829e277534883abe126f"
-      },
-      "env": {
-        "client": "optional",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar"
-      ],
-      "fileSize": 2051671
     },
     {
       "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
